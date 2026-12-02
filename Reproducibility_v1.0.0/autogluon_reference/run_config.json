@@ -1,0 +1,26 @@
+{
+  "data_seed": 20,
+  "numpy_seed": 42,
+  "label": "V (kN)",
+  "eval_metric": "r2",
+  "fit_kwargs": {
+    "presets": "best_quality",
+    "num_bag_folds": 10,
+    "num_stack_levels": 1,
+    "verbosity": 2
+  },
+  "model_for_figures": "WeightedEnsemble_L2",
+  "shap": {
+    "background": "kmeans on training data",
+    "background_size": 20,
+    "explained_rows": 158,
+    "features": 12,
+    "nsamples": 500
+  },
+  "notes": [
+    "No training time limit added; original fit arguments retained.",
+    "WeightedEnsemble_L2 fixed to the manuscript model; test leaderboard never used to change selection.",
+    "Model and data seed 17 originals untouched; all newly trained artifacts live here.",
+    "Figure8_actual_rank follows original summary_plot sorting; paper_order is a separate formatting version."
+  ]
+}

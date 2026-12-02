@@ -1,0 +1,51 @@
+{
+  "created_local_date": "2026-12-02",
+  "source_reference": "C:/Users/Wzq/AppData/Local/Temp/codex-clipboard-bc7dc457-e32d-442c-8e31-1bc9e1231854.png",
+  "source_pixels": [
+    582,
+    873
+  ],
+  "output_pixels": [
+    3780,
+    5670
+  ],
+  "dpi": 600,
+  "method": "New SVG vector reconstruction of supplied workflow, no raster embedding or raster upscaling",
+  "scope": "Reference-faithful diagram; reference wording retained, not new training evidence",
+  "scientific_caveat": "The reference says multi-layer stacking; verified AutoGluon main fit used zero additional stack levels. Actual experiments remain as previously audited.",
+  "no_model_execution": true,
+  "manuscript_not_modified": true,
+  "renderer_versions": {
+    "aom": "3.15.1",
+    "archive": "3.8.9",
+    "cairo": "1.18.6",
+    "cgif": "0.5.4",
+    "exif": "0.6.26",
+    "expat": "2.8.5",
+    "ffi": "3.8.0",
+    "fontconfig": "2.18.3",
+    "freetype": "2.14.3",
+    "fribidi": "1.0.17",
+    "glib": "2.90.0",
+    "harfbuzz": "14.5.0",
+    "heif": "1.23.5",
+    "highway": "1.4.0",
+    "imagequant": "2.4.1",
+    "lcms": "2.19.1",
+    "mozjpeg": "0826579",
+    "pango": "1.58.2",
+    "pixman": "0.46.4",
+    "png": "1.6.58",
+    "proxy-libintl": "0.5",
+    "rsvg": "2.63.2",
+    "tiff": "4.7.2",
+    "uhdr": "2.0.2",
+    "vips": "8.18.7",
+    "webp": "1.6.0",
+    "xml2": "2.15.4",
+    "zlib-ng": "2.3.3",
+    "sharp": "0.35.5"
+  },
+  "png_sha256": "e2bed31d78f9c04f0bbb6e3333083d37b2da07df23b4a5e8f6dba92150acfc3a",
+  "svg_sha256": "f57a48d92ec4236895417e7c2694055d25ff29d93f1d381db1cdccc5e13a216d"
+}

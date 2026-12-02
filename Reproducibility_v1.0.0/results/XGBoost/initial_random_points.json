@@ -1,0 +1,142 @@
+[
+  {
+    "n_estimators": 335.25232043090966,
+    "learning_rate": 0.4498797266756148,
+    "max_depth": 18.37296094212062,
+    "min_child_weight": 4.263349909230736,
+    "subsample": 0.7107668756850559
+  },
+  {
+    "n_estimators": 376.70303270355356,
+    "learning_rate": 0.19555366158265,
+    "max_depth": 12.77766418172121,
+    "min_child_weight": 3.631805862235252,
+    "subsample": 0.7581550653648844
+  },
+  {
+    "n_estimators": 208.92656082663356,
+    "learning_rate": 0.3621169074645712,
+    "max_depth": 16.745054141885156,
+    "min_child_weight": 4.401310559099981,
+    "subsample": 0.9325734681983088
+  },
+  {
+    "n_estimators": 114.6657225684343,
+    "learning_rate": 0.06717993021511863,
+    "max_depth": 16.269210492315516,
+    "min_child_weight": 1.956872864798438,
+    "subsample": 0.776441804182644
+  },
+  {
+    "n_estimators": 443.050212467905,
+    "learning_rate": 0.47539172279600833,
+    "max_depth": 13.42530287016737,
+    "min_child_weight": 1.7151220793999062,
+    "subsample": 0.93107557994152
+  },
+  {
+    "n_estimators": 296.9524158458198,
+    "learning_rate": 0.3193140021261372,
+    "max_depth": 17.59246884370559,
+    "min_child_weight": 2.844157585169723,
+    "subsample": 0.8493820219921915
+  },
+  {
+    "n_estimators": 371.7644470213003,
+    "learning_rate": 0.32888509792043175,
+    "max_depth": 9.03192858116531,
+    "min_child_weight": 1.269298667756071,
+    "subsample": 0.9314335415075689
+  },
+  {
+    "n_estimators": 292.39365291985837,
+    "learning_rate": 0.1713111397894869,
+    "max_depth": 12.659615842627277,
+    "min_child_weight": 2.054515314640227,
+    "subsample": 0.7931534650138892
+  },
+  {
+    "n_estimators": 350.74137508654,
+    "learning_rate": 0.28315040718041845,
+    "max_depth": 9.77869339369703,
+    "min_child_weight": 2.5793728834337095,
+    "subsample": 0.7773923757595556
+  },
+  {
+    "n_estimators": 332.8964493140862,
+    "learning_rate": 0.0891980681174558,
+    "max_depth": 13.972007296475297,
+    "min_child_weight": 4.303294309024041,
+    "subsample": 0.7469175155532841
+  },
+  {
+    "n_estimators": 393.72020772682123,
+    "learning_rate": 0.2102352817186229,
+    "max_depth": 16.68031856544995,
+    "min_child_weight": 4.215882270444034,
+    "subsample": 0.9358214330580552
+  },
+  {
+    "n_estimators": 336.91480746232514,
+    "learning_rate": 0.33559970938454564,
+    "max_depth": 14.698509301634136,
+    "min_child_weight": 2.7025459158562035,
+    "subsample": 0.854070500127323
+  },
+  {
+    "n_estimators": 300.5031374864389,
+    "learning_rate": 0.028171067350211604,
+    "max_depth": 15.621741427722709,
+    "min_child_weight": 3.4817224008680383,
+    "subsample": 0.9333425603851728
+  },
+  {
+    "n_estimators": 283.76378625915174,
+    "learning_rate": 0.19610472180424002,
+    "max_depth": 9.378383053305818,
+    "min_child_weight": 3.2289154499479684,
+    "subsample": 0.72524908050926
+  },
+  {
+    "n_estimators": 352.5126676576184,
+    "learning_rate": 0.4728395390809803,
+    "max_depth": 18.368563024096076,
+    "min_child_weight": 4.514330319053565,
+    "subsample": 0.8034254881020986
+  },
+  {
+    "n_estimators": 381.2402128167879,
+    "learning_rate": 0.2683954263200936,
+    "max_depth": 14.889754333708542,
+    "min_child_weight": 2.0731625347004123,
+    "subsample": 0.8823301238254861
+  },
+  {
+    "n_estimators": 119.26294800584799,
+    "learning_rate": 0.3507953133179203,
+    "max_depth": 9.489078164770412,
+    "min_child_weight": 1.6625422196252444,
+    "subsample": 0.7996755820369862
+  },
+  {
+    "n_estimators": 166.17509820213218,
+    "learning_rate": 0.4581726106911363,
+    "max_depth": 9.260375088803128,
+    "min_child_weight": 1.4304290593627282,
+    "subsample": 0.7351005310698103
+  },
+  {
+    "n_estimators": 402.20943951829884,
+    "learning_rate": 0.4210582845159714,
+    "max_depth": 5.533055400072624,
+    "min_child_weight": 1.4857750792029871,
+    "subsample": 0.9673024165190959
+  },
+  {
+    "n_estimators": 306.03689369708684,
+    "learning_rate": 0.46296531569804394,
+    "max_depth": 13.718639445657622,
+    "min_child_weight": 4.093025549225616,
+    "subsample": 0.8268030683034867
+  }
+]

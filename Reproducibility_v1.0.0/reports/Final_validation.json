@@ -1,0 +1,82 @@
+[
+  {
+    "model": "XGBoost",
+    "split_and_CV_folds_match": true,
+    "input_features": [
+      "f′c(MPa)",
+      "b (mm)",
+      "h (mm)",
+      "rho_l (%)",
+      "rho_v",
+      "fy (MPa)",
+      "fyv (MPa)",
+      "s (mm)",
+      "a / d",
+      "eta_l (%)",
+      "eta_w (%)",
+      "d (mm)"
+    ],
+    "test_prediction_CSV_matches_metrics": true,
+    "saved_model_reload_verified": true
+  },
+  {
+    "model": "LightGBM",
+    "split_and_CV_folds_match": true,
+    "input_features": [
+      "f′c(MPa)",
+      "b (mm)",
+      "h (mm)",
+      "rho_l (%)",
+      "rho_v",
+      "fy (MPa)",
+      "fyv (MPa)",
+      "s (mm)",
+      "a / d",
+      "eta_l (%)",
+      "eta_w (%)",
+      "d (mm)"
+    ],
+    "test_prediction_CSV_matches_metrics": true,
+    "saved_model_reload_verified": true
+  },
+  {
+    "model": "GBDT",
+    "split_and_CV_folds_match": true,
+    "input_features": [
+      "f′c(MPa)",
+      "b (mm)",
+      "h (mm)",
+      "rho_l (%)",
+      "rho_v",
+      "fy (MPa)",
+      "fyv (MPa)",
+      "s (mm)",
+      "a / d",
+      "eta_l (%)",
+      "eta_w (%)",
+      "d (mm)"
+    ],
+    "test_prediction_CSV_matches_metrics": true,
+    "saved_model_reload_verified": true
+  },
+  {
+    "model": "RandomForest",
+    "split_and_CV_folds_match": true,
+    "input_features": [
+      "f′c(MPa)",
+      "b (mm)",
+      "h (mm)",
+      "rho_l (%)",
+      "rho_v",
+      "fy (MPa)",
+      "fyv (MPa)",
+      "s (mm)",
+      "a / d",
+      "eta_l (%)",
+      "eta_w (%)",
+      "d (mm)"
+    ],
+    "test_prediction_CSV_matches_metrics": true,
+    "saved_model_reload_verified": true
+  }
+]

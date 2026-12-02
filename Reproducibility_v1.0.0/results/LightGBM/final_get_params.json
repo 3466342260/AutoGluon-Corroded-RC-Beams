@@ -1,0 +1,40 @@
+{
+  "memory": null,
+  "steps": [
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "regressor",
+      "LGBMRegressor(learning_rate=np.float64(0.3), max_depth=3,\n              min_child_weight=np.float64(4.191747302790123), n_estimators=312,\n              n_jobs=1, random_state=0, subsample=np.float64(1.0), verbose=-1)"
+    ]
+  ],
+  "transform_input": null,
+  "verbose": false,
+  "scaler": "StandardScaler()",
+  "regressor": "LGBMRegressor(learning_rate=np.float64(0.3), max_depth=3,\n              min_child_weight=np.float64(4.191747302790123), n_estimators=312,\n              n_jobs=1, random_state=0, subsample=np.float64(1.0), verbose=-1)",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "regressor__boosting_type": "gbdt",
+  "regressor__class_weight": null,
+  "regressor__colsample_bytree": 1.0,
+  "regressor__importance_type": "split",
+  "regressor__learning_rate": 0.3,
+  "regressor__max_depth": 3,
+  "regressor__min_child_samples": 20,
+  "regressor__min_child_weight": 4.191747302790123,
+  "regressor__min_split_gain": 0.0,
+  "regressor__n_estimators": 312,
+  "regressor__n_jobs": 1,
+  "regressor__num_leaves": 31,
+  "regressor__objective": null,
+  "regressor__random_state": 0,
+  "regressor__reg_alpha": 0.0,
+  "regressor__reg_lambda": 0.0,
+  "regressor__subsample": 1.0,
+  "regressor__subsample_for_bin": 200000,
+  "regressor__subsample_freq": 0,
+  "regressor__verbose": -1
+}

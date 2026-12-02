@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4800" height="3600" viewBox="0 0 1448 1086"><defs>
+<linearGradient id="canvas" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f5fbff"/><stop offset="1" stop-color="#f7fcff"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop stop-color="#f4fbff"/><stop offset=".40" stop-color="#ffffff"/><stop offset="1" stop-color="#fcfeff"/></linearGradient>
+<linearGradient id="header" x2="0" y2="1"><stop stop-color="#f3fbff"/><stop offset="1" stop-color="#eff9ff"/></linearGradient>
+<linearGradient id="warmHeader" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#fff8f2"/></linearGradient>
+<linearGradient id="field" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fcfdff"/></linearGradient>
+<linearGradient id="button" x2="0" y2="1"><stop stop-color="#079dff"/><stop offset=".45" stop-color="#008bff"/><stop offset="1" stop-color="#0067ed"/></linearGradient>
+<linearGradient id="buttonLight" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf9ff"/></linearGradient>
+<linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#a9c8ed"/><stop offset="1" stop-color="#779aca"/></linearGradient>
+<linearGradient id="pill" x2="0" y2="1"><stop stop-color="#e0f9dd"/><stop offset="1" stop-color="#bcebb6"/></linearGradient>
+<linearGradient id="predict" x2="0" y2="1"><stop stop-color="#f2fbff"/><stop offset="1" stop-color="#e7f6ff"/></linearGradient>
+</defs><g font-family="Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0.6" y="0.6" width="1446.8" height="1084.8" rx="4" fill="url(#canvas)" stroke="#9bb9e5" stroke-width="1.2"/>
+<line x1="0" y1="79" x2="1448" y2="79" stroke="#d4e8ff" stroke-width="1" />
+<text x="32" y="39" font-size="30.5" fill="#000063" font-weight="bold" text-anchor="start" >Corroded RC Beam Shear Capacity Prediction System</text>
+<text x="33" y="67" font-size="22" fill="#6c78c5" font-weight="normal" text-anchor="start" textLength="342" lengthAdjust="spacingAndGlyphs">AutoGluon WeightedEnsemble_L2</text>
+<line x1="1308" y1="26" x2="1323" y2="26" stroke="#6b80cc" stroke-width="2" />
+<rect x="1359" y="19" width="13" height="13" rx="0" fill="none" stroke="#6b80cc" stroke-width="2"/>
+<line x1="1411" y1="20" x2="1423" y2="32" stroke="#6b80cc" stroke-width="2" />
+<line x1="1423" y1="20" x2="1411" y2="32" stroke="#6b80cc" stroke-width="2" />
+<rect x="18" y="92" width="566" height="146" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="19" y="93" width="564" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="129" x2="584" y2="129" stroke="#d4eaff" stroke-width="1" />
+<text x="45" y="118" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Project Information</text>
+<text x="36" y="164" font-size="15" fill="#3448bc" font-weight="normal" text-anchor="start" >Project Name</text>
+<rect x="143" y="142" width="180" height="35" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="156" y="167" font-size="16" fill="#0000c8" font-weight="normal" text-anchor="start" >Coastal Bridge A</text>
+<text x="343" y="164" font-size="15" fill="#3448bc" font-weight="normal" text-anchor="start" >Inspection Date</text>
+<rect x="450" y="142" width="121" height="35" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="463" y="167" font-size="16" fill="#0000c8" font-weight="normal" text-anchor="start" >2026-09-01</text>
+<rect x="550" y="152" width="14" height="15" rx="1" fill="none" stroke="#5e78ca" stroke-width="1.2"/>
+<line x1="550" y1="157" x2="564" y2="157" stroke="#5e78ca" stroke-width="1.1" />
+<line x1="554" y1="150" x2="554" y2="154" stroke="#5e78ca" stroke-width="1.5" />
+<line x1="560" y1="150" x2="560" y2="154" stroke="#5e78ca" stroke-width="1.5" />
+<rect x="554" y="160" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<rect x="554" y="164" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<rect x="558" y="160" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<rect x="558" y="164" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<rect x="561" y="160" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<rect x="561" y="164" width="1.5" height="1.5" rx="0" fill="#5e78ca" stroke="none" stroke-width="1"/>
+<text x="36" y="209" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Member ID</text>
+<rect x="143" y="187" width="180" height="35" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="156" y="212" font-size="16" fill="#0000c8" font-weight="normal" text-anchor="start" >B3-2</text>
+<text x="343" y="209" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Engineer</text>
+<rect x="450" y="187" width="121" height="35" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="463" y="212" font-size="16" fill="#0000c8" font-weight="normal" text-anchor="start" >Z. Wang</text>
+<rect x="18" y="250" width="566" height="128" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="19" y="251" width="564" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="287" x2="584" y2="287" stroke="#d4eaff" stroke-width="1" />
+<text x="45" y="276" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Geometry Parameters</text>
+<text x="565" y="276" font-size="15" fill="#5866bf" font-weight="normal" text-anchor="end" >Unit: mm (except a / d)</text>
+<text x="35" y="314" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">b</tspan> <tspan font-family="Arial" font-style="normal">(mm)</tspan></text>
+<text x="180" y="314" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">h</tspan> <tspan font-family="Arial" font-style="normal">(mm)</tspan></text>
+<text x="321" y="314" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">d</tspan> <tspan font-family="Arial" font-style="normal">(mm)</tspan></text>
+<text x="468" y="314" font-size="18" fill="#0808d7" font-weight="normal" text-anchor="start" >a / d</text>
+<rect x="35" y="326" width="126" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="48" y="351" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >300</text>
+<rect x="181" y="326" width="121" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="194" y="351" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >500</text>
+<rect x="322" y="326" width="121" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="335" y="351" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >460</text>
+<rect x="467" y="326" width="104" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="480" y="351" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >3.0</text>
+<rect x="18" y="389" width="566" height="128" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="19" y="390" width="564" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="426" x2="584" y2="426" stroke="#d4eaff" stroke-width="1" />
+<text x="45" y="415" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Material Properties</text>
+<text x="568" y="416" font-size="15" fill="#5866bf" font-weight="normal" text-anchor="end" >Unit: MPa</text>
+<text x="35" y="454" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">f′</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">c</tspan> <tspan font-family="Arial" font-style="normal">(MPa)</tspan></text>
+<text x="229" y="454" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">f</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">y</tspan> <tspan font-family="Arial" font-style="normal">(MPa)</tspan></text>
+<text x="409" y="454" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">f</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">yv</tspan> <tspan font-family="Arial" font-style="normal">(MPa)</tspan></text>
+<rect x="35" y="467" width="172" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="48" y="492" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >32.5</text>
+<rect x="229" y="467" width="157" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="242" y="492" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >400</text>
+<rect x="410" y="467" width="160" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="423" y="492" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >300</text>
+<rect x="18" y="530" width="566" height="128" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="19" y="531" width="564" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="567" x2="584" y2="567" stroke="#d4eaff" stroke-width="1" />
+<text x="45" y="556" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Reinforcement Parameters</text>
+<text x="35" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">l</tspan> <tspan font-family="Arial" font-style="normal">(%)</tspan></text>
+<text x="229" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">v</tspan></text>
+<text x="409" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">s</tspan> <tspan font-family="Arial" font-style="normal">(mm)</tspan></text>
+<rect x="35" y="606" width="172" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="48" y="631" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >1.20</text>
+<rect x="229" y="606" width="157" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="242" y="631" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >0.25</text>
+<rect x="410" y="606" width="160" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="423" y="631" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >150</text>
+<rect x="18" y="672" width="566" height="128" rx="5" fill="url(#panel)" stroke="#ff7a19" stroke-width="1"/>
+<rect x="19" y="673" width="564" height="36" rx="4" fill="url(#warmHeader)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="709" x2="584" y2="709" stroke="#ffe2cc" stroke-width="1" />
+<text x="45" y="698" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Corrosion Parameters</text>
+<text x="567" y="699" font-size="15" fill="#5866bf" font-weight="normal" text-anchor="end" >Unit: %</text>
+<text x="35" y="738" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">η</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">l</tspan> <tspan font-family="Arial" font-style="normal">(%)</tspan></text>
+<text x="322" y="738" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">η</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">w</tspan> <tspan font-family="Arial" font-style="normal">(%)</tspan></text>
+<rect x="35" y="750" width="266" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="48" y="775" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >15</text>
+<rect x="322" y="750" width="248" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
+<text x="335" y="775" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >20</text>
+<rect x="18" y="817" width="566" height="199" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="19" y="818" width="564" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="18" y1="854" x2="584" y2="854" stroke="#d4eaff" stroke-width="1" />
+<circle cx="49" cy="837" r="14" fill="#0647d5" stroke="none" stroke-width="1"/>
+<path d="M 41.58 837 l 4.760000000000001 4.760000000000001 l 9.520000000000001 -10.64" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="844" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Input Validity Check</text>
+<circle cx="49" cy="878" r="12" fill="#008600" stroke="none" stroke-width="1"/>
+<path d="M 42.64 878 l 4.08 4.08 l 8.16 -9.120000000000001" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="884" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >All 12 required parameters entered.</text>
+<path d="M 49 899 Q 51 896 53 900 l 9 18 Q 62 922 58 922 h -20 Q 34 922 37 917 Z" fill="#ff7a00"/>
+<line x1="49" y1="906" x2="49" y2="913" stroke="white" stroke-width="2.4" />
+<circle cx="49" cy="918" r="1.35" fill="white" stroke="none" stroke-width="1"/>
+<text x="81" y="917" font-size="16" fill="#0808d7" ><tspan font-family="Times New Roman" font-style="italic">b</tspan> = 300 mm exceeds database maximum (254 mm).</text>
+<path d="M 49 933 Q 51 930 53 934 l 9 18 Q 62 956 58 956 h -20 Q 34 956 37 951 Z" fill="#ff7a00"/>
+<line x1="49" y1="940" x2="49" y2="947" stroke="white" stroke-width="2.4" />
+<circle cx="49" cy="952" r="1.35" fill="white" stroke="none" stroke-width="1"/>
+<text x="81" y="951" font-size="16" fill="#0808d7" ><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan baseline-shift="sub" font-size="12">l</tspan> = 1.20% is below database minimum (1.22%).</text>
+<circle cx="49" cy="980" r="12" fill="#788ba8" stroke="none" stroke-width="1"/>
+<text x="49" y="988" font-size="23" fill="white" font-weight="bold" text-anchor="middle" font-family="Times New Roman">i</text>
+<text x="81" y="985" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Review predictions for out-of-range inputs.</text>
+<rect x="596" y="92" width="430" height="211" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="597" y="93" width="428" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="596" y1="129" x2="1026" y2="129" stroke="#d4eaff" stroke-width="1" />
+<rect x="613" y="109.8" width="5.28" height="13.200000000000001" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<rect x="620.68" y="99" width="5.28" height="24" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<rect x="628.36" y="105.72" width="5.28" height="17.28" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<text x="650" y="118" font-size="19" fill="#0000e8" textLength="313" lengthAdjust="spacingAndGlyphs"><tspan font-weight="bold">Current Case Prediction</tspan> <tspan>(Single Input)</tspan></text>
+<rect x="610" y="139" width="405" height="154" rx="4" fill="url(#predict)" stroke="#a5d2ff" stroke-width="1"/>
+<text x="813" y="164" font-size="18" fill="#0000e8" font-weight="bold" text-anchor="middle" >Predicted Shear Capacity</text>
+<text x="690" y="202" font-size="35" fill="#0808b4" ><tspan font-family="Times New Roman" font-style="italic" font-size="41">V</tspan><tspan x="714" y="209" font-family="Times New Roman" font-weight="bold" font-size="24">pred</tspan></text>
+<text x="769" y="205" font-size="34" fill="#0808b4" font-weight="bold" text-anchor="start" >=</text>
+<text x="804" y="205" font-size="32" fill="#0808b4" font-weight="bold" text-anchor="start" >126.35 kN</text>
+<text x="813" y="235" font-size="18" fill="#6a6cbb" font-weight="normal" text-anchor="middle" >Example prediction</text>
+<rect x="643" y="247" width="342" height="41" rx="5" fill="url(#button)" stroke="#0098ff" stroke-width="1.1"/>
+<path d="M 703.1 258 l 15 8.4 l -15 8.4 Z" fill="white"/>
+<text x="825" y="274" font-size="16" fill="white" font-weight="normal" text-anchor="middle" >Predict Single Case</text>
+<rect x="1036" y="92" width="394" height="211" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="1037" y="93" width="392" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="1036" y1="129" x2="1430" y2="129" stroke="#d4eaff" stroke-width="1" />
+<g transform="translate(1065 112)"><g fill="#0635c4">
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+<rect x="-3" y="-14" width="6" height="7" rx="1" fill="#0635c4" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(0 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(45 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(90 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(135 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(180 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(225 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(270 1065 112)"/>
+<rect x="1062" y="98" width="6" height="28" rx="1" fill="#0635c4" transform="rotate(315 1065 112)"/>
+<circle cx="1065" cy="112" r="10" fill="#0635c4" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="112" r="5.5" fill="#f4fbff" stroke="none" stroke-width="1"/>
+<text x="1097" y="118" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Model Information</text>
+<text x="1057" y="164" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Model</text>
+<text x="1176" y="164" font-size="16" fill="#0303cb" font-weight="normal" text-anchor="start" textLength="244" lengthAdjust="spacingAndGlyphs">AutoGluon WeightedEnsemble_L2</text>
+<text x="1057" y="196" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Database</text>
+<text x="1176" y="196" font-size="16" fill="#0303cb" font-weight="normal" text-anchor="start" >158 experimental samples</text>
+<text x="1057" y="228" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Input Features</text>
+<text x="1176" y="228" font-size="16" fill="#0303cb" font-weight="normal" text-anchor="start" >12 physical variables</text>
+<text x="1057" y="260" font-size="16" fill="#0808d7" font-weight="normal" text-anchor="start" >Target</text>
+<text x="1176" y="260" font-size="16" fill="#0303cb" font-weight="normal" text-anchor="start" >Shear capacity V (kN)</text>
+<rect x="596" y="315" width="834" height="297" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="597" y="316" width="832" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="596" y1="352" x2="1430" y2="352" stroke="#d4eaff" stroke-width="1" />
+<rect x="613" y="321" width="22" height="25" rx="2" fill="#0734ca" stroke="#0734ca" stroke-width="0"/>
+<line x1="618" y1="328" x2="630" y2="328" stroke="white" stroke-width="2" />
+<line x1="618" y1="333" x2="630" y2="333" stroke="white" stroke-width="2" />
+<line x1="618" y1="338" x2="626" y2="338" stroke="white" stroke-width="2" />
+<text x="658" y="341" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Batch Prediction Workspace</text>
+<text x="615" y="376" font-size="18" fill="#0000e8" font-weight="bold" text-anchor="start" >Import Excel / CSV File</text>
+<rect x="615" y="389" width="470" height="115" rx="1" fill="url(#predict)" stroke="#79b2ff" stroke-width="1"/>
+<rect x="615" y="389" width="470" height="115" fill="none" stroke="#79b2ff" stroke-width="1" stroke-dasharray="5 3"/>
+<circle cx="845" cy="426" r="18" fill="url(#cloud)" stroke="none" stroke-width="1"/>
+<circle cx="831" cy="434" r="13" fill="url(#cloud)" stroke="none" stroke-width="1"/>
+<circle cx="863" cy="434" r="13" fill="url(#cloud)" stroke="none" stroke-width="1"/>
+<rect x="828" y="427" width="37" height="19" rx="9" fill="url(#cloud)" stroke="none" stroke-width="1"/>
+<path d="M 846 420 l -11 12 h 7 v 15 h 9 v -15 h 7 Z" fill="white"/>
+<text x="850" y="468" font-size="16" fill="#0303cc" font-weight="normal" text-anchor="middle" >Drag and drop file here</text>
+<text x="850" y="488" font-size="16" fill="#0303cc" font-weight="normal" text-anchor="middle" >or click to browse</text>
+<text x="615" y="526" font-size="14" fill="#6471bd" font-weight="normal" text-anchor="start" >Supported format: .xlsx, .csv   |   Maximum file size: 50 MB</text>
+<rect x="1106" y="358" width="312" height="172" rx="4" fill="url(#header)" stroke="#dcedff" stroke-width="1"/>
+<text x="1120" y="380" font-size="16" fill="#0000e8" font-weight="bold" text-anchor="start" >Batch Prediction Steps</text>
+<circle cx="1134" cy="409" r="12.5" fill="#80b0fa" stroke="none" stroke-width="1"/>
+<text x="1134" y="416" font-size="18" fill="white" font-weight="normal" text-anchor="middle" >1</text>
+<text x="1161" y="415" font-size="14" fill="#0000df" font-weight="normal" text-anchor="start" >Prepare input file (use template format).</text>
+<circle cx="1134" cy="441" r="12.5" fill="#80b0fa" stroke="none" stroke-width="1"/>
+<text x="1134" y="448" font-size="18" fill="white" font-weight="normal" text-anchor="middle" >2</text>
+<text x="1161" y="447" font-size="15" fill="#0000df" font-weight="normal" text-anchor="start" >Import file with multiple cases.</text>
+<circle cx="1134" cy="473" r="12.5" fill="#80b0fa" stroke="none" stroke-width="1"/>
+<text x="1134" y="480" font-size="18" fill="white" font-weight="normal" text-anchor="middle" >3</text>
+<text x="1161" y="479" font-size="15" fill="#0000df" font-weight="normal" text-anchor="start" >Run batch prediction.</text>
+<circle cx="1134" cy="505" r="12.5" fill="#80b0fa" stroke="none" stroke-width="1"/>
+<text x="1134" y="512" font-size="18" fill="white" font-weight="normal" text-anchor="middle" >4</text>
+<text x="1161" y="511" font-size="15" fill="#0000df" font-weight="normal" text-anchor="start" >Export results to CSV/Excel.</text>
+<line x1="624" y1="536" x2="624" y2="546.88" stroke="#0093ff" stroke-width="3" />
+<path d="M 619.68 542.88 l 4.32 4.48 l 4.32 -4.48" fill="none" stroke="#0093ff" stroke-width="3"/>
+<path d="M 616 546.88 v 4 h 16 v -4" fill="none" stroke="#0093ff" stroke-width="2"/>
+<text x="644" y="550" font-size="15" fill="#0035ff" font-weight="normal" text-anchor="start" >Download Input Template (Excel)</text>
+<line x1="644" y1="553" x2="863" y2="553" stroke="#0035ff" stroke-width="0.7" />
+<circle cx="1063" cy="545" r="9" fill="#0090ff" stroke="none" stroke-width="1"/>
+<text x="1063" y="551" font-size="14" fill="white" font-weight="bold" text-anchor="middle" >?</text>
+<text x="1083" y="550" font-size="15" fill="#0035ff" font-weight="normal" text-anchor="start" >View Input Format Guide</text>
+<line x1="1083" y1="553" x2="1253" y2="553" stroke="#0035ff" stroke-width="0.7" />
+<rect x="611" y="563" width="216" height="41" rx="5" fill="url(#buttonLight)" stroke="#a1b5ff" stroke-width="1.1"/>
+<path d="M 659 578 h 7 l 3 -4 h 10 v 18 h -22 v -14 Z" fill="none" stroke="#0303ee" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="734" y="590" font-size="16" fill="#0303ee" font-weight="normal" text-anchor="middle" >Import File</text>
+<rect x="842" y="563" width="315" height="41" rx="5" fill="url(#button)" stroke="#0098ff" stroke-width="1.1"/>
+<path d="M 884.5 574 l 15 8.4 l -15 8.4 Z" fill="white"/>
+<text x="1010.5" y="590" font-size="16" fill="white" font-weight="normal" text-anchor="middle" >Run Batch Prediction</text>
+<rect x="1170" y="563" width="248" height="41" rx="5" fill="url(#buttonLight)" stroke="#a1b5ff" stroke-width="1.1"/>
+<line x1="1236" y1="572" x2="1236" y2="586.96" stroke="#0303ee" stroke-width="3" />
+<path d="M 1230.06 581.46 l 5.94 6.16 l 5.94 -6.16" fill="none" stroke="#0303ee" stroke-width="3"/>
+<path d="M 1225 586.96 v 5.5 h 22 v -5.5" fill="none" stroke="#0303ee" stroke-width="2"/>
+<text x="1309" y="590" font-size="16" fill="#0303ee" font-weight="normal" text-anchor="middle" >Export Results</text>
+<rect x="596" y="622" width="834" height="211" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="597" y="623" width="832" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="596" y1="659" x2="1430" y2="659" stroke="#d4eaff" stroke-width="1" />
+<rect x="613" y="628" width="22" height="25" rx="2" fill="#0734ca" stroke="#0734ca" stroke-width="0"/>
+<line x1="618" y1="635" x2="630" y2="635" stroke="white" stroke-width="2" />
+<line x1="618" y1="640" x2="630" y2="640" stroke="white" stroke-width="2" />
+<line x1="618" y1="645" x2="626" y2="645" stroke="white" stroke-width="2" />
+<text x="658" y="648" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Batch Prediction Results</text>
+<text x="1413" y="648" font-size="15" fill="#6570bd" font-weight="normal" text-anchor="end" >Total Cases: 5   |   Completed: 5</text>
+<rect x="608" y="659" width="812" height="166" rx="0" fill="#ffffff" stroke="#c7ddff" stroke-width="1"/>
+<rect x="608" y="659" width="812" height="27" rx="0" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="608" y1="659" x2="608" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="664" y1="659" x2="664" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="789" y1="659" x2="789" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="902" y1="659" x2="902" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="1001" y1="659" x2="1001" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="1097" y1="659" x2="1097" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="1241" y1="659" x2="1241" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="1420" y1="659" x2="1420" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="659" x2="1420" y2="659" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="686" x2="1420" y2="686" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="713.8" x2="1420" y2="713.8" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="741.6" x2="1420" y2="741.6" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="769.4" x2="1420" y2="769.4" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="797.2" x2="1420" y2="797.2" stroke="#d1e3ff" stroke-width="1" />
+<line x1="608" y1="825" x2="1420" y2="825" stroke="#d1e3ff" stroke-width="1" />
+<text x="636" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >No.</text>
+<text x="726.5" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >Member ID</text>
+<text x="845.5" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >b (mm)</text>
+<text x="951.5" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >h (mm)</text>
+<text x="1049" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >a / d</text>
+<text x="1169" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" ></text>
+<text x="1330.5" y="679" font-size="15" fill="#0303dc" font-weight="normal" text-anchor="middle" >Status</text>
+<text x="1169" y="679" font-size="15" fill="#0303dc" text-anchor="middle">V<tspan baseline-shift="sub" font-size="10">pred</tspan> (kN)</text>
+<text x="636" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >1</text>
+<text x="726.5" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >B3-1</text>
+<text x="845.5" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >300</text>
+<text x="951.5" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >500</text>
+<text x="1049" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >3.0</text>
+<text x="1169" y="706" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >118.42</text>
+<rect x="1270" y="689" width="120" height="23" rx="4" fill="url(#pill)" stroke="none" stroke-width="1"/>
+<text x="1330" y="706" font-size="14" fill="#0b6909" font-weight="normal" text-anchor="middle" >Completed</text>
+<text x="636" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >2</text>
+<text x="726.5" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >B3-2</text>
+<text x="845.5" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >300</text>
+<text x="951.5" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >500</text>
+<text x="1049" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >3.0</text>
+<text x="1169" y="733.8" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >126.35</text>
+<rect x="1270" y="716.8" width="120" height="23" rx="4" fill="url(#pill)" stroke="none" stroke-width="1"/>
+<text x="1330" y="733.8" font-size="14" fill="#0b6909" font-weight="normal" text-anchor="middle" >Completed</text>
+<text x="636" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >3</text>
+<text x="726.5" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >B3-3</text>
+<text x="845.5" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >250</text>
+<text x="951.5" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >450</text>
+<text x="1049" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >2.5</text>
+<text x="1169" y="761.6" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >98.76</text>
+<rect x="1270" y="744.6" width="120" height="23" rx="4" fill="url(#pill)" stroke="none" stroke-width="1"/>
+<text x="1330" y="761.6" font-size="14" fill="#0b6909" font-weight="normal" text-anchor="middle" >Completed</text>
+<text x="636" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >4</text>
+<text x="726.5" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >B3-4</text>
+<text x="845.5" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >300</text>
+<text x="951.5" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >500</text>
+<text x="1049" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >3.5</text>
+<text x="1169" y="789.4" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >141.20</text>
+<rect x="1270" y="772.4" width="120" height="23" rx="4" fill="url(#pill)" stroke="none" stroke-width="1"/>
+<text x="1330" y="789.4" font-size="14" fill="#0b6909" font-weight="normal" text-anchor="middle" >Completed</text>
+<text x="636" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >5</text>
+<text x="726.5" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >B3-5</text>
+<text x="845.5" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >350</text>
+<text x="951.5" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >550</text>
+<text x="1049" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >3.0</text>
+<text x="1169" y="817.2" font-size="15" fill="#1111bc" font-weight="normal" text-anchor="middle" >155.37</text>
+<rect x="1270" y="800.2" width="120" height="23" rx="4" fill="url(#pill)" stroke="none" stroke-width="1"/>
+<text x="1330" y="817.2" font-size="14" fill="#0b6909" font-weight="normal" text-anchor="middle" >Completed</text>
+<rect x="596" y="842" width="430" height="174" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="597" y="843" width="428" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="596" y1="879" x2="1026" y2="879" stroke="#d4eaff" stroke-width="1" />
+<rect x="613" y="857.35" width="5.06" height="12.65" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<rect x="620.36" y="847" width="5.06" height="23" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<rect x="627.72" y="853.44" width="5.06" height="16.56" rx="0" fill="#063bd0" stroke="none" stroke-width="1"/>
+<text x="653" y="866" font-size="19" fill="#0000e8" textLength="252" lengthAdjust="spacingAndGlyphs"><tspan font-weight="bold">Global SHAP Importance</tspan> <tspan>(Top 5)</tspan></text>
+<line x1="670" y1="880" x2="670" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="670" y1="975" x2="670" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="670" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >0</text>
+<line x1="731.4" y1="880" x2="731.4" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="731.4" y1="975" x2="731.4" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="731.4" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >5</text>
+<line x1="792.8" y1="880" x2="792.8" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="792.8" y1="975" x2="792.8" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="792.8" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >10</text>
+<line x1="854.2" y1="880" x2="854.2" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="854.2" y1="975" x2="854.2" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="854.2" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >15</text>
+<line x1="915.6" y1="880" x2="915.6" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="915.6" y1="975" x2="915.6" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="915.6" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >20</text>
+<line x1="977" y1="880" x2="977" y2="975" stroke="#e7eaf1" stroke-width="0.8" />
+<line x1="977" y1="975" x2="977" y2="981" stroke="#6377c6" stroke-width="1" />
+<text x="977" y="994" font-size="12" fill="#1616aa" font-weight="normal" text-anchor="middle" >25</text>
+<line x1="670" y1="879" x2="670" y2="975" stroke="#6277c3" stroke-width="1" />
+<line x1="670" y1="975" x2="977" y2="975" stroke="#6277c3" stroke-width="1" />
+<text x="650" y="894" font-size="14" fill="#0202b9" text-anchor="end"><tspan font-family="Times New Roman" font-style="italic">b</tspan></text>
+<rect x="670" y="882" width="236.39000000000001" height="13" rx="0" fill="url(#button)" stroke="none" stroke-width="1"/>
+<text x="915.39" y="893" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="start" >19.25</text>
+<text x="650" y="912.5" font-size="14" fill="#0202b9" text-anchor="end"><tspan font-family="Times New Roman" font-style="italic">a / d</tspan></text>
+<rect x="670" y="900.5" width="169.0956" height="13" rx="0" fill="url(#button)" stroke="none" stroke-width="1"/>
+<text x="848.0956" y="911.5" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="start" >13.77</text>
+<text x="650" y="931" font-size="14" fill="#0202b9" text-anchor="end"><tspan font-family="Times New Roman" font-style="italic">h</tspan></text>
+<rect x="670" y="919" width="116.5372" height="13" rx="0" fill="url(#button)" stroke="none" stroke-width="1"/>
+<text x="795.5372" y="930" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="start" >9.49</text>
+<text x="650" y="949.5" font-size="14" fill="#0202b9" text-anchor="end"><tspan font-family="Times New Roman" font-style="italic">s</tspan></text>
+<rect x="670" y="937.5" width="108.678" height="13" rx="0" fill="url(#button)" stroke="none" stroke-width="1"/>
+<text x="787.678" y="948.5" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="start" >8.85</text>
+<text x="650" y="968" font-size="14" fill="#0202b9" text-anchor="end"><tspan font-family="Times New Roman" font-style="italic">η</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="10.08">w</tspan></text>
+<rect x="670" y="956" width="101.06439999999999" height="13" rx="0" fill="url(#button)" stroke="none" stroke-width="1"/>
+<text x="780.0644" y="967" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="start" >8.23</text>
+<text x="824" y="1010" font-size="12" fill="#0707b8" font-weight="normal" text-anchor="middle" >Mean absolute SHAP value (kN)</text>
+<rect x="1036" y="842" width="394" height="174" rx="5" fill="url(#panel)" stroke="#cbe7ff" stroke-width="1"/>
+<rect x="1037" y="843" width="392" height="36" rx="4" fill="url(#header)" stroke="none" stroke-width="1"/>
+<line x1="1036" y1="879" x2="1430" y2="879" stroke="#d4eaff" stroke-width="1" />
+<path d="M 1062 866 v -5 c -10 -7 -6 -16 3 -16 c 9 0 13 9 3 16 v 5 Z M 1062 870 h 6" fill="none" stroke="#0808f3" stroke-width="2.4"/>
+<text x="1097" y="867" font-size="19" fill="#0000e8" font-weight="bold" text-anchor="start" textLength="276" lengthAdjust="spacingAndGlyphs">Engineering Recommendation</text>
+<rect x="1048" y="886" width="370" height="112" rx="3" fill="url(#header)" stroke="#dcedff" stroke-width="1"/>
+<text x="1066" y="914" font-size="15" fill="#0303c8" font-weight="normal" text-anchor="start" textLength="333" lengthAdjust="spacingAndGlyphs">For preliminary assessment of corroded RC beams.</text>
+<text x="1066" y="940" font-size="15" fill="#0303c8" font-weight="normal" text-anchor="start" >Interpret results with inspection data, applicable</text>
+<text x="1066" y="965" font-size="15" fill="#0303c8" font-weight="normal" text-anchor="start" >design provisions, and engineering judgment.</text>
+<line x1="0" y1="1027" x2="1448" y2="1027" stroke="#cfe7ff" stroke-width="1" />
+<rect x="195" y="1032" width="307" height="41" rx="5" fill="url(#button)" stroke="#0098ff" stroke-width="1.1"/>
+<path d="M 237.60000000000002 1043 l 15 8.4 l -15 8.4 Z" fill="white"/>
+<text x="359.5" y="1059" font-size="16" fill="white" font-weight="normal" text-anchor="middle" >Predict Single Case</text>
+<rect x="514" y="1032" width="201" height="41" rx="5" fill="url(#buttonLight)" stroke="#a1b5ff" stroke-width="1.1"/>
+<path d="M 551 1049 a 10 10 0 0 1 17 -3 M 568 1043 v 6 h -6 M 570 1058 a 10 10 0 0 1 -17 3 M 553 1064 v -6 h 6" fill="none" stroke="#0303ee" stroke-width="2.5"/>
+<text x="626.5" y="1059" font-size="16" fill="#0303ee" font-weight="normal" text-anchor="middle" >Reset Inputs</text>
+<rect x="727" y="1032" width="249" height="41" rx="5" fill="url(#buttonLight)" stroke="#a1b5ff" stroke-width="1.1"/>
+<rect x="768" y="1041" width="22" height="25" rx="2" fill="none" stroke="#0303ee" stroke-width="2"/>
+<line x1="773" y1="1050" x2="784" y2="1050" stroke="#0303ee" stroke-width="1.6" />
+<line x1="773" y1="1055" x2="785" y2="1055" stroke="#0303ee" stroke-width="1.6" />
+<line x1="773" y1="1060" x2="782" y2="1060" stroke="#0303ee" stroke-width="1.6" />
+<text x="863.5" y="1059" font-size="16" fill="#0303ee" font-weight="normal" text-anchor="middle" >Export Results</text>
+<rect x="990" y="1032" width="262" height="41" rx="5" fill="url(#buttonLight)" stroke="#a1b5ff" stroke-width="1.1"/>
+<circle cx="1017" cy="1049" r="4" fill="#0303ee" stroke="none" stroke-width="1"/>
+<circle cx="1010" cy="1052" r="3.2" fill="#0303ee" stroke="none" stroke-width="1"/>
+<circle cx="1025" cy="1052" r="3.2" fill="#0303ee" stroke="none" stroke-width="1"/>
+<path d="M 1010 1063 q 0 -12 8 -12 q 8 0 8 12 Z M 1000 1063 q 0 -8 7 -8 q 5 0 5 8 Z M 1024 1063 q 0 -8 6 -8 q 6 0 6 8 Z" fill="#0303ee"/>
+<text x="1133" y="1059" font-size="16" fill="#0303ee" font-weight="normal" text-anchor="middle" >View Example Dataset</text>
+</g></svg>

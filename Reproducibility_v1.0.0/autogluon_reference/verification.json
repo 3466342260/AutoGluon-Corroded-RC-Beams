@@ -1,0 +1,139 @@
+{
+  "shap_shape": [
+    158,
+    12
+  ],
+  "shap_max_additivity_error": 1.1368683772161603e-13,
+  "all_values_finite": true,
+  "image_metadata": [
+    {
+      "file": "C:\\Users\\Wzq\\Documents\\ChatGPT\\w\\seed20_reproduction_20261126\\figures\\Figure7_original_predictions_600dpi.png",
+      "pixels": [
+        4015,
+        2125
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "physical_size_mm": [
+        169.9686732706799,
+        89.95851325035984
+      ]
+    },
+    {
+      "file": "C:\\Users\\Wzq\\Documents\\ChatGPT\\w\\seed20_reproduction_20261126\\figures\\Figure7_seed20_rerun_600dpi.png",
+      "pixels": [
+        4015,
+        2125
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "physical_size_mm": [
+        169.9686732706799,
+        89.95851325035984
+      ]
+    },
+    {
+      "file": "C:\\Users\\Wzq\\Documents\\ChatGPT\\w\\seed20_reproduction_20261126\\figures\\Figure8_seed20_actual_rank_600dpi.png",
+      "pixels": [
+        3543,
+        2952
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "physical_size_mm": [
+        149.98729997459995,
+        124.96824993649989
+      ]
+    },
+    {
+      "file": "C:\\Users\\Wzq\\Documents\\ChatGPT\\w\\seed20_reproduction_20261126\\figures\\Figure8_seed20_paper_order_600dpi.png",
+      "pixels": [
+        3543,
+        2952
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "physical_size_mm": [
+        149.98729997459995,
+        124.96824993649989
+      ]
+    },
+    {
+      "file": "C:\\Users\\Wzq\\Documents\\ChatGPT\\w\\seed20_reproduction_20261126\\figures\\Figure9_seed20_dependence_600dpi.png",
+      "pixels": [
+        4251,
+        2716
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "physical_size_mm": [
+        179.95935991871985,
+        114.97756328845992
+      ]
+    }
+  ],
+  "source_integrity": [
+    {
+      "source": "E:\\训练结果\\111.xlsx",
+      "sha256": "652b13e7c3b51153e9cd8b3fcae6650c29c7e15b9f9e05d054c164e7906639c6",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\autogluon shap6.23.ipynb",
+      "sha256": "251b7a84e8a477f2364b8ba124cf6d8831ef8964252e1607e3c7a48503df7b2e",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\autogluon final.ipynb",
+      "sha256": "83ef7ca5f3f1bb9bbe2e797bde677adc71a51901767423e52fb771b9b8ba65e3",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\箱线图-2.ipynb",
+      "sha256": "914f7c51fdbf5bc1c24ad7e0ce939aff545917bf43dd52a8681d2642fb1ff62e",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\测试结果-xgboost.csv",
+      "sha256": "24e5c93608b280e0b5c744dae3ae57b352a55a1162b12b15fa63631dd3ad60d2",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\测试结果-lightgbm.csv",
+      "sha256": "c3751bb5df491fc0cdc08bcf617e3a711e8813daef3ca81435bfdb422aac9998",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\测试结果-gbdt.csv",
+      "sha256": "3e5184390f73dacfc5730e36aade837e8cd462ad1b3f3cb04109da453665933b",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\测试结果-randomforest.csv",
+      "sha256": "8b3100a21d522b060ef5cbc8ed726e9cf9d46b5f6827279d902b316c53cb6606",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\测试结果-autogluon-weightedensemble-final.csv",
+      "sha256": "497ce4367e658a855c77bf902cddf5cfd57da9a154671e9e4ba9e13067c252d7",
+      "unchanged": true
+    },
+    {
+      "source": "E:\\训练结果\\AutoGluon_SHAP_feature_importance_final.csv",
+      "sha256": "a6d91c9094eec262bf23e494982891b0c5b75cbc07c773ecb022e4b9d7d99fcc",
+      "unchanged": true
+    }
+  ],
+  "old_prediction_cache_matches_at_1e-4": true,
+  "all_shap_importance_means_match_manuscript_rounding": true
+}

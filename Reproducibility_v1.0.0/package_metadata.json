@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "assembled_local_date": "2026-12-02",
+  "release_status": "local_prepared_not_uploaded",
+  "doi": null,
+  "author_metadata_finalized": false,
+  "reuse_license_selected": false,
+  "paired_model_archive": "AutoGluon_model_v1.0.0.zip",
+  "paired_model_manifest_sha256": "0f865bb4e0ecc70e52473a9edf6d7cff1fa44ec71c5029c8335ce4c8eb1a3a76",
+  "model_snapshot_scope": "verified_2026-11-26_reproduction",
+  "accepted_baseline_objective": "negative mean fold MAE",
+  "source_inputs_unchanged": true,
+  "training_implementation_unchanged": true
+}

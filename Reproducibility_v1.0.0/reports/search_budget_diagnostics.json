@@ -1,0 +1,46 @@
+[
+  {
+    "model": "XGBoost",
+    "CV_MAE_after_100": 10.308538599503347,
+    "CV_MAE_after_200": 10.124537605627989,
+    "improvement_100_to_200_kN": 0.18400099387535818,
+    "improvement_100_to_200_percent": 1.7849377203110355,
+    "best_trial": 148,
+    "last_50_improvement_kN": 0.0,
+    "selected_fold_MAE_std_kN": 1.8262302768324048,
+    "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+  },
+  {
+    "model": "LightGBM",
+    "CV_MAE_after_100": 12.388125427783569,
+    "CV_MAE_after_200": 12.388125427783569,
+    "improvement_100_to_200_kN": 0.0,
+    "improvement_100_to_200_percent": 0.0,
+    "best_trial": 43,
+    "last_50_improvement_kN": 0.0,
+    "selected_fold_MAE_std_kN": 2.7989305129219963,
+    "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+  },
+  {
+    "model": "GBDT",
+    "CV_MAE_after_100": 9.924201864357999,
+    "CV_MAE_after_200": 9.924201864357999,
+    "improvement_100_to_200_kN": 0.0,
+    "improvement_100_to_200_percent": 0.0,
+    "best_trial": 66,
+    "last_50_improvement_kN": 0.0,
+    "selected_fold_MAE_std_kN": 1.2426254013003537,
+    "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+  },
+  {
+    "model": "RandomForest",
+    "CV_MAE_after_100": 11.486221028915056,
+    "CV_MAE_after_200": 11.472810222185203,
+    "improvement_100_to_200_kN": 0.013410806729853064,
+    "improvement_100_to_200_percent": 0.11675560391962783,
+    "best_trial": 200,
+    "last_50_improvement_kN": 0.013410806729853064,
+    "selected_fold_MAE_std_kN": 2.4608766434759,
+    "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+  }
+]

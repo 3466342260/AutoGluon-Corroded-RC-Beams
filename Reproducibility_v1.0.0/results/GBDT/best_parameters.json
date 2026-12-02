@@ -1,0 +1,21 @@
+{
+  "raw_search_params": {
+    "max_depth": 5.5503039286267795,
+    "n_estimators": 255.56494805788458,
+    "learning_rate": 0.1284358130230044,
+    "min_samples_leaf": 5.367452818219392,
+    "min_samples_split": 2.6087181751111768,
+    "subsample": 1.0
+  },
+  "effective_final_params": {
+    "max_depth": 5,
+    "n_estimators": 255,
+    "learning_rate": 0.1284358130230044,
+    "min_samples_leaf": 5,
+    "min_samples_split": 2,
+    "subsample": 1.0,
+    "random_state": 0,
+    "verbose": 0
+  },
+  "mean_CV_MAE_kN": 9.924201864357999
+}

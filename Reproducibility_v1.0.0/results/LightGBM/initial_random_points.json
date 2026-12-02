@@ -1,0 +1,142 @@
+[
+  {
+    "max_depth": 5.940654005386371,
+    "n_estimators": 459.0854911637672,
+    "learning_rate": 0.2685439115476653,
+    "min_child_weight": 8.342537295769155,
+    "subsample": 0.7107668756850559
+  },
+  {
+    "max_depth": 6.458787908794419,
+    "n_estimators": 251.47237680216327,
+    "learning_rate": 0.16036817417994337,
+    "min_child_weight": 6.9215631900293175,
+    "subsample": 0.7581550653648844
+  },
+  {
+    "max_depth": 4.36158201033292,
+    "n_estimators": 387.4423734404663,
+    "learning_rate": 0.23707104674311302,
+    "min_child_weight": 8.652948757974958,
+    "subsample": 0.9325734681983088
+  },
+  {
+    "max_depth": 3.183321532105429,
+    "n_estimators": 146.67749405315806,
+    "learning_rate": 0.22787140285143326,
+    "min_child_weight": 3.1529639457964853,
+    "subsample": 0.776441804182644
+  },
+  {
+    "max_depth": 7.288127655848813,
+    "n_estimators": 479.9116104457211,
+    "learning_rate": 0.17288918882323578,
+    "min_child_weight": 2.609024678649789,
+    "subsample": 0.93107557994152
+  },
+  {
+    "max_depth": 5.461905198072747,
+    "n_estimators": 352.5012262254181,
+    "learning_rate": 0.2534543976449747,
+    "min_child_weight": 5.149354566631876,
+    "subsample": 0.8493820219921915
+  },
+  {
+    "max_depth": 6.397055587766253,
+    "n_estimators": 360.31436564933205,
+    "learning_rate": 0.08795061923586267,
+    "min_child_weight": 1.6059220024511596,
+    "subsample": 0.9314335415075689
+  },
+  {
+    "max_depth": 5.404920661498229,
+    "n_estimators": 231.6825630934587,
+    "learning_rate": 0.158085906290794,
+    "min_child_weight": 3.372659457940511,
+    "subsample": 0.7931534650138892
+  },
+  {
+    "max_depth": 6.134267188581751,
+    "n_estimators": 322.979924228913,
+    "learning_rate": 0.10238807227814256,
+    "min_child_weight": 4.553588987725846,
+    "subsample": 0.7773923757595556
+  },
+  {
+    "max_depth": 5.911205616426078,
+    "n_estimators": 164.65148417751493,
+    "learning_rate": 0.18345880773185574,
+    "min_child_weight": 8.432412195304092,
+    "subsample": 0.7469175155532841
+  },
+  {
+    "max_depth": 6.671502596585265,
+    "n_estimators": 263.4573728315289,
+    "learning_rate": 0.23581949226536572,
+    "min_child_weight": 8.235735108499078,
+    "subsample": 0.9358214330580552
+  },
+  {
+    "max_depth": 5.961435093279064,
+    "n_estimators": 365.79568113024135,
+    "learning_rate": 0.19750451316492662,
+    "min_child_weight": 4.830728310676458,
+    "subsample": 0.854070500127323
+  },
+  {
+    "max_depth": 5.506289218580486,
+    "n_estimators": 114.83352436751969,
+    "learning_rate": 0.21535366760263905,
+    "min_child_weight": 6.583875401953086,
+    "subsample": 0.9333425603851728
+  },
+  {
+    "max_depth": 5.297047328239397,
+    "n_estimators": 251.92222188101226,
+    "learning_rate": 0.09464873903057912,
+    "min_child_weight": 6.015059762382929,
+    "subsample": 0.72524908050926
+  },
+  {
+    "max_depth": 6.15640834572023,
+    "n_estimators": 477.8281951681472,
+    "learning_rate": 0.2684588851325242,
+    "min_child_weight": 8.907243217870523,
+    "subsample": 0.8034254881020986
+  },
+  {
+    "max_depth": 6.515502660209849,
+    "n_estimators": 310.93504189395395,
+    "learning_rate": 0.20120191711836513,
+    "min_child_weight": 3.4146157030759277,
+    "subsample": 0.8823301238254861
+  },
+  {
+    "max_depth": 3.2407868500731,
+    "n_estimators": 378.20025576973086,
+    "learning_rate": 0.0967888445188946,
+    "min_child_weight": 2.4907199941568,
+    "subsample": 0.7996755820369862
+  },
+  {
+    "max_depth": 3.827188727526652,
+    "n_estimators": 465.8551924009276,
+    "learning_rate": 0.09236725171686046,
+    "min_child_weight": 1.9684653835661385,
+    "subsample": 0.7351005310698103
+  },
+  {
+    "max_depth": 6.777617993978735,
+    "n_estimators": 435.557783278344,
+    "learning_rate": 0.020305737734737397,
+    "min_child_weight": 2.092993928206721,
+    "subsample": 0.9673024165190959
+  },
+  {
+    "max_depth": 5.575461171213585,
+    "n_estimators": 469.76760465146447,
+    "learning_rate": 0.17856036261604735,
+    "min_child_weight": 7.959307485757636,
+    "subsample": 0.8268030683034867
+  }
+]

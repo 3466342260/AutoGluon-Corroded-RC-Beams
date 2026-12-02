@@ -1,0 +1,17 @@
+{
+  "package_version": "1.0.0",
+  "saved_reproduction_date": "2026-11-26",
+  "predictor_subdirectory": "model_seed20",
+  "selected_model": "WeightedEnsemble_L2",
+  "ensemble_members": {
+    "LightGBM_r188_BAG_L1": 0.625,
+    "XGBoost_BAG_L1": 0.375
+  },
+  "data_split_seed": 20,
+  "historical_original_model_snapshot_recovered": false,
+  "paired_reproducibility_package": "Reproducibility_v1.0.0.zip",
+  "saved_model_files": 576,
+  "saved_model_bytes": 622443073,
+  "model_manifest_sha256": "0f865bb4e0ecc70e52473a9edf6d7cff1fa44ec71c5029c8335ce4c8eb1a3a76",
+  "scope": "Verified 26-Nov reproduction matching original manuscript cached test predictions within 0.00001 kN; not the unrecovered original historical model snapshot."
+}

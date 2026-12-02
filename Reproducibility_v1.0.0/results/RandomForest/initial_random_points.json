@@ -1,0 +1,142 @@
+[
+  {
+    "max_depth": 13.821962016159114,
+    "n_estimators": 459.0854911637672,
+    "min_samples_split": 9.132245835797665,
+    "min_samples_leaf": 8.342537295769155,
+    "max_features": 0.7107668756850559
+  },
+  {
+    "max_depth": 15.376363726383259,
+    "n_estimators": 251.47237680216327,
+    "min_samples_split": 6.148087563584645,
+    "min_samples_leaf": 6.9215631900293175,
+    "max_features": 0.7581550653648844
+  },
+  {
+    "max_depth": 9.084746030998758,
+    "n_estimators": 387.4423734404663,
+    "min_samples_split": 8.264028875672084,
+    "min_samples_leaf": 8.652948757974958,
+    "max_features": 0.9325734681983088
+  },
+  {
+    "max_depth": 5.549964596316286,
+    "n_estimators": 146.67749405315806,
+    "min_samples_split": 8.010245595901608,
+    "min_samples_leaf": 3.1529639457964853,
+    "max_features": 0.776441804182644
+  },
+  {
+    "max_depth": 17.864382967546437,
+    "n_estimators": 479.9116104457211,
+    "min_samples_split": 6.493494864089263,
+    "min_samples_leaf": 2.609024678649789,
+    "max_features": 0.93107557994152
+  },
+  {
+    "max_depth": 12.385715594218242,
+    "n_estimators": 352.5012262254181,
+    "min_samples_split": 8.715983383309649,
+    "min_samples_leaf": 5.149354566631876,
+    "max_features": 0.8493820219921915
+  },
+  {
+    "max_depth": 15.191166763298762,
+    "n_estimators": 360.31436564933205,
+    "min_samples_split": 4.150361909954833,
+    "min_samples_leaf": 1.6059220024511596,
+    "max_features": 0.9314335415075689
+  },
+  {
+    "max_depth": 12.214761984494688,
+    "n_estimators": 231.6825630934587,
+    "min_samples_split": 6.085128449401214,
+    "min_samples_leaf": 3.372659457940511,
+    "max_features": 0.7931534650138892
+  },
+  {
+    "max_depth": 14.40280156574525,
+    "n_estimators": 322.979924228913,
+    "min_samples_split": 4.548636476638416,
+    "min_samples_leaf": 4.553588987725846,
+    "max_features": 0.7773923757595556
+  },
+  {
+    "max_depth": 13.733616849278235,
+    "n_estimators": 164.65148417751493,
+    "min_samples_split": 6.785070558120158,
+    "min_samples_leaf": 8.432412195304092,
+    "max_features": 0.7469175155532841
+  },
+  {
+    "max_depth": 16.014507789755797,
+    "n_estimators": 263.4573728315289,
+    "min_samples_split": 8.229503234906641,
+    "min_samples_leaf": 8.235735108499078,
+    "max_features": 0.9358214330580552
+  },
+  {
+    "max_depth": 13.884305279837193,
+    "n_estimators": 365.79568113024135,
+    "min_samples_split": 7.172538294204872,
+    "min_samples_leaf": 4.830728310676458,
+    "max_features": 0.854070500127323
+  },
+  {
+    "max_depth": 12.51886765574146,
+    "n_estimators": 114.83352436751969,
+    "min_samples_split": 7.664928761452112,
+    "min_samples_leaf": 6.583875401953086,
+    "max_features": 0.9333425603851728
+  },
+  {
+    "max_depth": 11.891141984718189,
+    "n_estimators": 251.92222188101226,
+    "min_samples_split": 4.335137628429769,
+    "min_samples_leaf": 6.015059762382929,
+    "max_features": 0.72524908050926
+  },
+  {
+    "max_depth": 14.469225037160689,
+    "n_estimators": 477.8281951681472,
+    "min_samples_split": 9.129900279517909,
+    "min_samples_leaf": 8.907243217870523,
+    "max_features": 0.8034254881020986
+  },
+  {
+    "max_depth": 15.546507980629546,
+    "n_estimators": 310.93504189395395,
+    "min_samples_split": 7.274535644644556,
+    "min_samples_leaf": 3.4146157030759277,
+    "max_features": 0.8823301238254861
+  },
+  {
+    "max_depth": 5.7223605502193,
+    "n_estimators": 378.20025576973086,
+    "min_samples_split": 4.394175021210886,
+    "min_samples_leaf": 2.4907199941568,
+    "max_features": 0.7996755820369862
+  },
+  {
+    "max_depth": 7.481566182579956,
+    "n_estimators": 465.8551924009276,
+    "min_samples_split": 4.272200047361668,
+    "min_samples_leaf": 1.9684653835661385,
+    "max_features": 0.7351005310698103
+  },
+  {
+    "max_depth": 16.332853981936204,
+    "n_estimators": 435.557783278344,
+    "min_samples_split": 2.284296213372066,
+    "min_samples_leaf": 2.092993928206721,
+    "max_features": 0.9673024165190959
+  },
+  {
+    "max_depth": 12.726383513640757,
+    "n_estimators": 469.76760465146447,
+    "min_samples_split": 6.649941037684065,
+    "min_samples_leaf": 7.959307485757636,
+    "max_features": 0.8268030683034867
+  }
+]

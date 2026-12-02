@@ -1,0 +1,128 @@
+{
+  "models": [
+    {
+      "model": "XGBoost",
+      "n": 32,
+      "R2": 0.9150511224071992,
+      "MAE_kN": 13.010512340068818,
+      "MSE_kN2": 477.19875280304916,
+      "RMSE_kN": 21.844879326813622,
+      "MAPE_percent": 10.718811810254813,
+      "Pearson_r": 0.9807112491630301,
+      "source": "new 12-feature fixed-split baseline rerun"
+    },
+    {
+      "model": "LightGBM",
+      "n": 32,
+      "R2": 0.9172541177249003,
+      "MAE_kN": 13.92859302140689,
+      "MSE_kN2": 464.8234672451032,
+      "RMSE_kN": 21.5597650090418,
+      "MAPE_percent": 15.885990167418464,
+      "Pearson_r": 0.9822891569051186,
+      "source": "new 12-feature fixed-split baseline rerun"
+    },
+    {
+      "model": "GBDT",
+      "n": 32,
+      "R2": 0.9160821039790682,
+      "MAE_kN": 12.427055873068756,
+      "MSE_kN2": 471.4072328418657,
+      "RMSE_kN": 21.71191453653652,
+      "MAPE_percent": 9.883384554614558,
+      "Pearson_r": 0.9810733950978684,
+      "source": "new 12-feature fixed-split baseline rerun"
+    },
+    {
+      "model": "RandomForest",
+      "n": 32,
+      "R2": 0.9543805986911383,
+      "MAE_kN": 11.21364900600383,
+      "MSE_kN2": 256.2661452993171,
+      "RMSE_kN": 16.008314880065207,
+      "MAPE_percent": 10.317285746800206,
+      "Pearson_r": 0.9853408049304383,
+      "source": "new 12-feature fixed-split baseline rerun"
+    },
+    {
+      "model": "AutoGluon-WE",
+      "n": 32,
+      "R2": 0.969225966179665,
+      "MAE_kN": 9.4523269375,
+      "MSE_kN2": 172.87256728895554,
+      "RMSE_kN": 13.148101280753641,
+      "MAPE_percent": 9.5109928878928,
+      "Pearson_r": 0.9876090539867822,
+      "source": "unchanged manuscript final prediction cache"
+    }
+  ],
+  "budget": {
+    "random_initial": 20,
+    "bayesian": 180,
+    "total_each": 200
+  },
+  "diagnostics": [
+    {
+      "model": "XGBoost",
+      "CV_MAE_after_100": 10.308538599503347,
+      "CV_MAE_after_200": 10.124537605627989,
+      "improvement_100_to_200_kN": 0.18400099387535818,
+      "improvement_100_to_200_percent": 1.7849377203110355,
+      "best_trial": 148,
+      "last_50_improvement_kN": 0.0,
+      "selected_fold_MAE_std_kN": 1.8262302768324048,
+      "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+    },
+    {
+      "model": "LightGBM",
+      "CV_MAE_after_100": 12.388125427783569,
+      "CV_MAE_after_200": 12.388125427783569,
+      "improvement_100_to_200_kN": 0.0,
+      "improvement_100_to_200_percent": 0.0,
+      "best_trial": 43,
+      "last_50_improvement_kN": 0.0,
+      "selected_fold_MAE_std_kN": 2.7989305129219963,
+      "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+    },
+    {
+      "model": "GBDT",
+      "CV_MAE_after_100": 9.924201864357999,
+      "CV_MAE_after_200": 9.924201864357999,
+      "improvement_100_to_200_kN": 0.0,
+      "improvement_100_to_200_percent": 0.0,
+      "best_trial": 66,
+      "last_50_improvement_kN": 0.0,
+      "selected_fold_MAE_std_kN": 1.2426254013003537,
+      "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+    },
+    {
+      "model": "RandomForest",
+      "CV_MAE_after_100": 11.486221028915056,
+      "CV_MAE_after_200": 11.472810222185203,
+      "improvement_100_to_200_kN": 0.013410806729853064,
+      "improvement_100_to_200_percent": 0.11675560391962783,
+      "best_trial": 200,
+      "last_50_improvement_kN": 0.013410806729853064,
+      "selected_fold_MAE_std_kN": 2.4608766434759,
+      "interpretation": "Training CV trace only; does not establish equivalence to a 2000-evaluation search."
+    }
+  ],
+  "original_files_checked": 39,
+  "available_original_sources_checked": 39,
+  "all_original_files_unchanged": true,
+  "all_available_original_files_unchanged": true,
+  "AutoGluon_retrained": false,
+  "SHAP_recomputed": false,
+  "figure7": {
+    "size_pixels": [
+      3780,
+      2126
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "physical_width_cm": 16.002
+  },
+  "baseline_python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]"
+}

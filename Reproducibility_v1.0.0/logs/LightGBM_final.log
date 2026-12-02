@@ -1,0 +1,53 @@
+E:\anaconda\Lib\site-packages\pandas\core\computation\expressions.py:22: UserWarning: Pandas requires version '2.10.2' or newer of 'numexpr' (version '2.10.1' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+{"model": "LightGBM", "stage": "search_started", "completed": 0, "target": 200, "time": "2026-12-01T18:39:44.032806+08:00"}
+{"model": "LightGBM", "trial": 1, "phase": "initial_random", "best_CV_MAE_kN": 12.649682184608789, "seconds": 0.3359413146972656, "elapsed": 0.6107227802276611, "time": "2026-12-01T18:39:44.638914+08:00"}
+{"model": "LightGBM", "trial": 2, "phase": "initial_random", "best_CV_MAE_kN": 12.649682184608789, "seconds": 0.18658757209777832, "elapsed": 0.8050107955932617, "time": "2026-12-01T18:39:44.833203+08:00"}
+{"model": "LightGBM", "trial": 3, "phase": "initial_random", "best_CV_MAE_kN": 12.405733984601905, "seconds": 0.21939349174499512, "elapsed": 1.034780740737915, "time": "2026-12-01T18:39:45.062970+08:00"}
+{"model": "LightGBM", "trial": 10, "phase": "initial_random", "best_CV_MAE_kN": 12.405733984601905, "seconds": 0.14835715293884277, "elapsed": 2.4589383602142334, "time": "2026-12-01T18:39:46.487130+08:00"}
+{"model": "LightGBM", "trial": 20, "phase": "initial_random", "best_CV_MAE_kN": 12.405733984601905, "seconds": 0.23770380020141602, "elapsed": 4.559290170669556, "time": "2026-12-01T18:39:48.587480+08:00"}
+{"model": "LightGBM", "trial": 30, "phase": "bayesian", "best_CV_MAE_kN": 12.405733984601905, "seconds": 0.4931952953338623, "elapsed": 11.315864562988281, "time": "2026-12-01T18:39:55.344052+08:00"}
+{"model": "LightGBM", "trial": 40, "phase": "bayesian", "best_CV_MAE_kN": 12.405733984601905, "seconds": 0.6281812191009521, "elapsed": 17.607536792755127, "time": "2026-12-01T18:40:01.635730+08:00"}
+{"model": "LightGBM", "trial": 50, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.6040387153625488, "elapsed": 24.131624221801758, "time": "2026-12-01T18:40:08.159812+08:00"}
+{"model": "LightGBM", "trial": 60, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.5704042911529541, "elapsed": 30.63051438331604, "time": "2026-12-01T18:40:14.658705+08:00"}
+{"model": "LightGBM", "trial": 70, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.7545008659362793, "elapsed": 37.28881335258484, "time": "2026-12-01T18:40:21.317005+08:00"}
+{"model": "LightGBM", "trial": 80, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.617814302444458, "elapsed": 43.91825032234192, "time": "2026-12-01T18:40:27.946441+08:00"}
+{"model": "LightGBM", "trial": 90, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.7040832042694092, "elapsed": 51.271772623062134, "time": "2026-12-01T18:40:35.299966+08:00"}
+{"model": "LightGBM", "trial": 100, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.5833289623260498, "elapsed": 59.25305533409119, "time": "2026-12-01T18:40:43.281246+08:00"}
+{"model": "LightGBM", "trial": 110, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.5860726833343506, "elapsed": 66.61641335487366, "time": "2026-12-01T18:40:50.644605+08:00"}
+{"model": "LightGBM", "trial": 120, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.9839317798614502, "elapsed": 73.87340712547302, "time": "2026-12-01T18:40:57.901598+08:00"}
+{"model": "LightGBM", "trial": 130, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 1.058189868927002, "elapsed": 81.92535066604614, "time": "2026-12-01T18:41:05.953541+08:00"}
+{"model": "LightGBM", "trial": 140, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.4703812599182129, "elapsed": 91.53822731971741, "time": "2026-12-01T18:41:15.566418+08:00"}
+{"model": "LightGBM", "trial": 150, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 1.0259251594543457, "elapsed": 100.06768727302551, "time": "2026-12-01T18:41:24.095877+08:00"}
+{"model": "LightGBM", "trial": 160, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.8832910060882568, "elapsed": 108.02778029441833, "time": "2026-12-01T18:41:32.055971+08:00"}
+{"model": "LightGBM", "trial": 170, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 1.0503981113433838, "elapsed": 117.515629529953, "time": "2026-12-01T18:41:41.543823+08:00"}
+{"model": "LightGBM", "trial": 180, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 0.9150466918945312, "elapsed": 126.91403579711914, "time": "2026-12-01T18:41:50.942230+08:00"}
+{"model": "LightGBM", "trial": 190, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 1.1797330379486084, "elapsed": 136.9313428401947, "time": "2026-12-01T18:42:00.959537+08:00"}
+{"model": "LightGBM", "trial": 200, "phase": "bayesian", "best_CV_MAE_kN": 12.388125427783569, "seconds": 1.105506181716919, "elapsed": 149.03575944900513, "time": "2026-12-01T18:42:13.063950+08:00"}
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+E:\anaconda\Lib\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+COMPLETE {"model": "LightGBM", "completed_at": "2026-12-01T18:42:13.395083+08:00", "configuration": {"model": "LightGBM", "feature_order": ["f′c(MPa)", "b (mm)", "h (mm)", "rho_l (%)", "rho_v", "fy (MPa)", "fyv (MPa)", "s (mm)", "a / d", "eta_l (%)", "eta_w (%)", "d (mm)"], "target": "V (kN)", "data_split_seed": 20, "split_method": "read original saved AutoGluon indices; no new split", "train_n": 126, "test_n": 32, "numpy_seed": 42, "model_seed": 0, "cv_seed": 20, "optimizer_seed": 20, "cv_n_splits": 10, "cv_shuffle": true, "objective": "negative mean fold MAE", "init_points": 20, "bayesian_iterations": 180, "total_evaluations": 200, "bounds": {"max_depth": [3, 8], "n_estimators": [100, 500], "learning_rate": [0.01, 0.3], "min_child_weight": [1, 10], "subsample": [0.7, 1.0]}, "integer_conversion": "int truncation in both CV and final fit", "preprocessing": "StandardScaler fitted inside each fold; final scaler on all 126 training rows", "cv_workers": 4, "estimator_n_jobs": 1, "gp_blas_threads": 2, "acquisition": "bayes_opt 3.2.1 default unconstrained UCB(kappa=2.576)", "test_used_in_search": false, "verification_only": false, "input_sha256": {"train_data.csv": "035b3dca8d5d51b5ada7a862425921a1b4aaf3bd5bd4a1c7c9048b2fc19df651", "test_data.csv": "41a39b005a255a55cb7244a2d565a351780db2de0ae7c2fe1b31493f79c9e2e1", "split_indices.json": "5e0d7089c5cb83e1998cb3f28246b9e25306007f17884bd9c3b5a6d2805cf833"}}, "train": {"n": 126, "R2": 0.9965049900703837, "MAE_kN": 4.464681871295524, "MSE_kN2": 33.607168042346586, "RMSE_kN": 5.797168967896881, "MAPE_percent": 4.930681877798091, "Pearson_r": 0.9982525204098378}, "test": {"n": 32, "R2": 0.9172541177249002, "MAE_kN": 13.928593021406892, "MSE_kN2": 464.8234672451037, "RMSE_kN": 21.55976500904181, "MAPE_percent": 15.885990167418468, "Pearson_r": 0.9822891569051186}, "OOF": {"n": 126, "R2": 0.9691381167625421, "MAE_kN": 12.386210479899075, "MSE_kN2": 296.7603860794798, "RMSE_kN": 17.22673463194577, "MAPE_percent": 11.32407355656678, "Pearson_r": 0.9847184315672439}, "selected_mean_fold_CV_MAE_kN": 12.388125427783569, "best_parameters": {"max_depth": 3, "n_estimators": 312, "learning_rate": 0.3, "min_child_weight": 4.191747302790123, "subsample": 1.0, "random_state": 0, "n_jobs": 1, "verbose": -1}, "total_completed_evaluations": 200, "initial_evaluations": 20, "bayesian_evaluations": 180, "elapsed_this_process_seconds": 149.37785077095032, "saved_model_reload_predictions_identical": true, "model_sha256": "1c3d3bedd44d9c89da60833b338c8b53950b5dd7fd75c16f59fef96cf267eaa8"}

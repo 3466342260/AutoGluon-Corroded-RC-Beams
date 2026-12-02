@@ -1,0 +1,51 @@
+E:\anaconda\Lib\site-packages\pandas\core\computation\expressions.py:22: UserWarning: Pandas requires version '2.10.2' or newer of 'numexpr' (version '2.10.1' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+{"model": "XGBoost", "stage": "search_started", "completed": 0, "target": 200, "time": "2026-12-01T18:39:44.019913+08:00"}
+{"model": "XGBoost", "trial": 1, "phase": "initial_random", "best_CV_MAE_kN": 11.678306734133987, "seconds": 0.7727503776550293, "elapsed": 1.0593292713165283, "time": "2026-12-01T18:39:45.074773+08:00"}
+{"model": "XGBoost", "trial": 2, "phase": "initial_random", "best_CV_MAE_kN": 11.678306734133987, "seconds": 0.6985142230987549, "elapsed": 1.7672076225280762, "time": "2026-12-01T18:39:45.782653+08:00"}
+{"model": "XGBoost", "trial": 3, "phase": "initial_random", "best_CV_MAE_kN": 11.569395442131237, "seconds": 0.40297818183898926, "elapsed": 2.180654764175415, "time": "2026-12-01T18:39:46.196099+08:00"}
+{"model": "XGBoost", "trial": 10, "phase": "initial_random", "best_CV_MAE_kN": 10.423110282604513, "seconds": 0.5741667747497559, "elapsed": 6.360708475112915, "time": "2026-12-01T18:39:50.376155+08:00"}
+{"model": "XGBoost", "trial": 20, "phase": "initial_random", "best_CV_MAE_kN": 10.423110282604513, "seconds": 0.5169806480407715, "elapsed": 11.873900175094604, "time": "2026-12-01T18:39:55.889342+08:00"}
+{"model": "XGBoost", "trial": 30, "phase": "bayesian", "best_CV_MAE_kN": 10.422487745774099, "seconds": 0.8682339191436768, "elapsed": 19.585269451141357, "time": "2026-12-01T18:40:03.600714+08:00"}
+{"model": "XGBoost", "trial": 40, "phase": "bayesian", "best_CV_MAE_kN": 10.422487745774099, "seconds": 0.7504456043243408, "elapsed": 27.890703439712524, "time": "2026-12-01T18:40:11.906148+08:00"}
+{"model": "XGBoost", "trial": 50, "phase": "bayesian", "best_CV_MAE_kN": 10.422487745774099, "seconds": 0.8145925998687744, "elapsed": 36.21379733085632, "time": "2026-12-01T18:40:20.229241+08:00"}
+{"model": "XGBoost", "trial": 60, "phase": "bayesian", "best_CV_MAE_kN": 10.387016734832372, "seconds": 0.5461881160736084, "elapsed": 43.50362992286682, "time": "2026-12-01T18:40:27.519076+08:00"}
+{"model": "XGBoost", "trial": 70, "phase": "bayesian", "best_CV_MAE_kN": 10.387016734832372, "seconds": 0.6558952331542969, "elapsed": 50.86487412452698, "time": "2026-12-01T18:40:34.880317+08:00"}
+{"model": "XGBoost", "trial": 80, "phase": "bayesian", "best_CV_MAE_kN": 10.387016734832372, "seconds": 1.117692232131958, "elapsed": 58.80792188644409, "time": "2026-12-01T18:40:42.823366+08:00"}
+{"model": "XGBoost", "trial": 90, "phase": "bayesian", "best_CV_MAE_kN": 10.387016734832372, "seconds": 0.45689892768859863, "elapsed": 67.51467180252075, "time": "2026-12-01T18:40:51.530122+08:00"}
+{"model": "XGBoost", "trial": 100, "phase": "bayesian", "best_CV_MAE_kN": 10.308538599503347, "seconds": 0.8318526744842529, "elapsed": 76.22630667686462, "time": "2026-12-01T18:41:00.241751+08:00"}
+{"model": "XGBoost", "trial": 110, "phase": "bayesian", "best_CV_MAE_kN": 10.308538599503347, "seconds": 1.213078498840332, "elapsed": 86.22412514686584, "time": "2026-12-01T18:41:10.239685+08:00"}
+{"model": "XGBoost", "trial": 120, "phase": "bayesian", "best_CV_MAE_kN": 10.216010781801664, "seconds": 0.879101037979126, "elapsed": 95.68324446678162, "time": "2026-12-01T18:41:19.698690+08:00"}
+{"model": "XGBoost", "trial": 130, "phase": "bayesian", "best_CV_MAE_kN": 10.133566640462629, "seconds": 1.5275344848632812, "elapsed": 106.41982364654541, "time": "2026-12-01T18:41:30.435271+08:00"}
+{"model": "XGBoost", "trial": 140, "phase": "bayesian", "best_CV_MAE_kN": 10.133566640462629, "seconds": 1.1985533237457275, "elapsed": 117.159832239151, "time": "2026-12-01T18:41:41.175277+08:00"}
+{"model": "XGBoost", "trial": 150, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 1.0555925369262695, "elapsed": 127.90599751472473, "time": "2026-12-01T18:41:51.921447+08:00"}
+{"model": "XGBoost", "trial": 160, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 0.8963732719421387, "elapsed": 136.40819787979126, "time": "2026-12-01T18:42:00.423644+08:00"}
+{"model": "XGBoost", "trial": 170, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 1.548079252243042, "elapsed": 147.29510831832886, "time": "2026-12-01T18:42:11.310557+08:00"}
+{"model": "XGBoost", "trial": 180, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 1.091698169708252, "elapsed": 156.6829013824463, "time": "2026-12-01T18:42:20.698344+08:00"}
+{"model": "XGBoost", "trial": 190, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 1.080369234085083, "elapsed": 164.8374741077423, "time": "2026-12-01T18:42:28.852917+08:00"}
+{"model": "XGBoost", "trial": 200, "phase": "bayesian", "best_CV_MAE_kN": 10.124537605627989, "seconds": 0.6372635364532471, "elapsed": 172.88373351097107, "time": "2026-12-01T18:42:36.899177+08:00"}
+Traceback (most recent call last):
+  File "C:\Users\Wzq\Documents\ChatGPT\w\baseline_seed20_no_id_20261201_1830\code\run_XGBoost.py", line 3, in <module>
+    model_cli('XGBoost')
+    ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Wzq\Documents\ChatGPT\w\baseline_seed20_no_id_20261201_1830\code\baseline_common.py", line 390, in model_cli
+    train_model(args.model, args.init_points, args.n_iter, args.workers, args.root, args.verify)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Wzq\Documents\ChatGPT\w\baseline_seed20_no_id_20261201_1830\code\baseline_common.py", line 347, in train_model
+    write_json(output / 'final_get_params.json', final.get_params(deep=True) | {
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        'regressor': repr(final.named_steps['regressor']), 'scaler': repr(final.named_steps['scaler'])})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Wzq\Documents\ChatGPT\w\baseline_seed20_no_id_20261201_1830\code\baseline_common.py", line 90, in write_json
+    temporary.write_text(json.dumps(jsonable(value), ensure_ascii=False, indent=2,
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                    allow_nan=False), encoding='utf-8')
+                                    ^^^^^^^^^^^^^^^^
+  File "E:\anaconda\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "E:\anaconda\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "E:\anaconda\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+ValueError: Out of range float values are not JSON compliant: nan

@@ -1,0 +1,41 @@
+{
+  "memory": null,
+  "steps": [
+    [
+      "scaler",
+      "StandardScaler()"
+    ],
+    [
+      "regressor",
+      "GradientBoostingRegressor(learning_rate=np.float64(0.1284358130230044),\n                          max_depth=5, min_samples_leaf=5, n_estimators=255,\n                          random_state=0, subsample=np.float64(1.0))"
+    ]
+  ],
+  "transform_input": null,
+  "verbose": false,
+  "scaler": "StandardScaler()",
+  "regressor": "GradientBoostingRegressor(learning_rate=np.float64(0.1284358130230044),\n                          max_depth=5, min_samples_leaf=5, n_estimators=255,\n                          random_state=0, subsample=np.float64(1.0))",
+  "scaler__copy": true,
+  "scaler__with_mean": true,
+  "scaler__with_std": true,
+  "regressor__alpha": 0.9,
+  "regressor__ccp_alpha": 0.0,
+  "regressor__criterion": "friedman_mse",
+  "regressor__init": null,
+  "regressor__learning_rate": 0.1284358130230044,
+  "regressor__loss": "squared_error",
+  "regressor__max_depth": 5,
+  "regressor__max_features": null,
+  "regressor__max_leaf_nodes": null,
+  "regressor__min_impurity_decrease": 0.0,
+  "regressor__min_samples_leaf": 5,
+  "regressor__min_samples_split": 2,
+  "regressor__min_weight_fraction_leaf": 0.0,
+  "regressor__n_estimators": 255,
+  "regressor__n_iter_no_change": null,
+  "regressor__random_state": 0,
+  "regressor__subsample": 1.0,
+  "regressor__tol": 0.0001,
+  "regressor__validation_fraction": 0.1,
+  "regressor__verbose": 0,
+  "regressor__warm_start": false
+}

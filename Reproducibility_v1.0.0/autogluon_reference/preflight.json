@@ -1,0 +1,54 @@
+{
+  "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+  "prefix": "E:\\anaconda\\envs\\automl",
+  "modules": {
+    "numpy": {
+      "ok": true,
+      "version": "2.0.2",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\numpy\\__init__.py",
+      "seconds": 2.0397331714630127
+    },
+    "pandas": {
+      "ok": true,
+      "version": "2.3.1",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\pandas\\__init__.py",
+      "seconds": 3.6873574256896973
+    },
+    "sklearn": {
+      "ok": true,
+      "version": "1.6.1",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\sklearn\\__init__.py",
+      "seconds": 4.193273067474365
+    },
+    "matplotlib": {
+      "ok": true,
+      "version": "3.9.4",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\matplotlib\\__init__.py",
+      "seconds": 0.5582716464996338
+    },
+    "shap": {
+      "ok": true,
+      "version": "0.49.1",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\shap\\__init__.py",
+      "seconds": 17.11007308959961
+    },
+    "lightgbm": {
+      "ok": true,
+      "version": "4.6.0",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\lightgbm\\__init__.py",
+      "seconds": 0.2846188545227051
+    },
+    "xgboost": {
+      "ok": true,
+      "version": "2.1.4",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\xgboost\\__init__.py",
+      "seconds": 0.7670047283172607
+    },
+    "autogluon.tabular": {
+      "ok": true,
+      "version": "1.4.0",
+      "file": "E:\\anaconda\\envs\\automl\\lib\\site-packages\\autogluon\\tabular\\__init__.py",
+      "seconds": 3.895353317260742
+    }
+  }
+}

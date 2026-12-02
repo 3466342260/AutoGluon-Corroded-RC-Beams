@@ -1,0 +1,132 @@
+[
+  {
+    "figure": 1,
+    "file": "Figure1_Histograms_600dpi.png",
+    "pixels": [
+      3780,
+      3300
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "7bb70bbf8f0f058a48a90441d81740ae7c95f56af19ee3872f7c60be130e6381"
+  },
+  {
+    "figure": 2,
+    "file": "Figure2_Framework_recreated_reference_600dpi_5490x2814.png",
+    "pixels": [
+      5490,
+      2814
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "eea12472c7c99892b32ec0e59ee9b7673c3ac371ca97594352d9d1509ae815e6"
+  },
+  {
+    "figure": 3,
+    "file": "Figure3_Workflow_recreated_reference_600dpi_3780x5670.png",
+    "pixels": [
+      3780,
+      5670
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "e2bed31d78f9c04f0bbb6e3333083d37b2da07df23b4a5e8f6dba92150acfc3a"
+  },
+  {
+    "figure": 4,
+    "file": "Figure4_AutoGluon_predictions_600dpi.png",
+    "pixels": [
+      3780,
+      3780
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "d5c78f6fd971b70fcf13459f514ef8514cfcfd2e19ad5e5d75cc11d6269c805f"
+  },
+  {
+    "figure": 5,
+    "file": "Figure5_Metric_improvements_updated_600dpi.png",
+    "pixels": [
+      3780,
+      2850
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "cb641002e3449461ddd13839ce8a5b5376dcacd821539002a44044cf8417f159"
+  },
+  {
+    "figure": 6,
+    "file": "Figure6_AutoGluon_residuals_600dpi.png",
+    "pixels": [
+      3780,
+      2880
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "a3b1225aeb989d0c189511665d73ea106ec0b84b4db667f8e7b780804d0297d1"
+  },
+  {
+    "figure": 7,
+    "file": "Figure7_Boxplot_updated_600dpi.png",
+    "pixels": [
+      3780,
+      2126
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "9c15619e6672491c541a77132cc1680ac524caed715e1fff864f99fc05ae2b36"
+  },
+  {
+    "figure": 8,
+    "file": "Figure8_SHAP_Beeswarm_600dpi.png",
+    "pixels": [
+      3780,
+      3150
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "620a20943f7ba20a0727496877e0cea404c42aaaa25bbcdab3b0e310ae4650a9"
+  },
+  {
+    "figure": 9,
+    "file": "Figure9_SHAP_Dependence_600dpi.png",
+    "pixels": [
+      3780,
+      2415
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "79f79e10fab42fd196498433b05a30c8c6e47dbb80a2ff54facac9fe230cd49b"
+  },
+  {
+    "figure": 10,
+    "file": "Figure10_Interface_recreated_600dpi_4800x3600.png",
+    "pixels": [
+      4800,
+      3600
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "sha256": "839a069ba70ecf57a82c168f19760cce5b62400eb6649b69ee427f05b7806358"
+  }
+]

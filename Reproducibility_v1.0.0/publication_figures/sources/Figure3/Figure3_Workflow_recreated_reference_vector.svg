@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3780" height="5670" viewBox="0 0 582 873"><defs>
+<linearGradient id="grey" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8f8f8"/><stop offset="1" stop-color="#eeeeee"/></linearGradient>
+<linearGradient id="layer" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9ee"/><stop offset="1" stop-color="#fff0dc"/></linearGradient>
+<linearGradient id="blueArea" x2="0" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#eff8ff"/></linearGradient>
+<linearGradient id="blueCard" x2="1" y2="1"><stop stop-color="#e8f4ff"/><stop offset="1" stop-color="#deeeff"/></linearGradient>
+<linearGradient id="blueSearch" x2="0" y2="1"><stop stop-color="#dceaff"/><stop offset="1" stop-color="#e0efff"/></linearGradient>
+<linearGradient id="redArea" x2="0" y2="1"><stop stop-color="#fff9f4"/><stop offset="1" stop-color="#fff2ed"/></linearGradient>
+<linearGradient id="redCard" x2="0" y2="1"><stop stop-color="#fff9f5"/><stop offset="1" stop-color="#ffe9e0"/></linearGradient>
+<linearGradient id="redSearch" x2="0" y2="1"><stop stop-color="#fffefb"/><stop offset="1" stop-color="#fff2e8"/></linearGradient>
+</defs><g font-family="Times New Roman" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="582" height="873" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<line x1="58.7" y1="85.8" x2="58.7" y2="828.3" stroke="#555555" stroke-width="0.8" stroke-dasharray="3.4 2.6"/>
+<rect x="16" y="25.4" width="86.5" height="60.8" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Data Layer</text>
+<circle cx="108" cy="54.8" r="2.8" fill="#080808"/>
+<line x1="111" y1="54.8" x2="167.4" y2="54.8" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="16" y="118.3" width="86.5" height="57" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="142.6" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a" transform="matrix(0.9643080776455856 0 0 1 2.114746399499055 0)">Data Partition</text>
+<text x="59.25" y="159.4" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Layer</text>
+<circle cx="108" cy="146.6" r="2.8" fill="#080808"/>
+<line x1="111" y1="146.6" x2="167.4" y2="146.6" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="16" y="204.5" width="86.5" height="57" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="228.79999999999998" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a" transform="matrix(0.8781809109701333 0 0 1 7.217781025019603 0)">Model Training</text>
+<text x="59.25" y="245.6" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Layer</text>
+<circle cx="108" cy="232.3" r="2.8" fill="#080808"/>
+<line x1="111" y1="232.3" x2="167.4" y2="232.3" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="16" y="560.3" width="86.5" height="64.5" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="588.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a" transform="matrix(0.8710407239819004 0 0 1 7.640837104072404 0)">Model Selection</text>
+<text x="59.25" y="605.15" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Layer</text>
+<circle cx="108" cy="593.1" r="2.8" fill="#080808"/>
+<line x1="111" y1="593.1" x2="167.4" y2="593.1" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="16" y="657.4" width="86.5" height="66.5" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="686.45" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Evaluation</text>
+<text x="59.25" y="703.25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Layer</text>
+<circle cx="108" cy="690.4" r="2.8" fill="#080808"/>
+<line x1="111" y1="690.4" x2="167.4" y2="690.4" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="16" y="761.8" width="86.5" height="66.5" rx="4.1" fill="url(#layer)" stroke="#c77c32" stroke-width="0.8" />
+<text x="59.25" y="790.85" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a" transform="matrix(0.9692106479432792 0 0 1 1.82426910936071 0)">Interpretation</text>
+<text x="59.25" y="807.65" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a0a0a">Layer</text>
+<circle cx="108" cy="794.5" r="2.8" fill="#080808"/>
+<line x1="111" y1="794.5" x2="167.4" y2="794.5" stroke="#313131" stroke-width="0.8" stroke-dasharray="2.7 2.6"/>
+<rect x="167.5" y="21.7" width="393.2" height="66.7" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="364.1" y="44" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">Data Collection &amp; Preprocessing</text>
+<text x="364.1" y="60.8" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">Data cleaning, missing-value handling,</text>
+<text x="364.1" y="75.2" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">feature screening, normalization.</text>
+<line x1="363.2" y1="88.4" x2="363.2" y2="112.4" stroke="#171717" stroke-width="0.9" />
+<path d="M 359.8 111.4 L 363.2 118.4 L 366.59999999999997 111.4 Z" fill="#080808"/>
+<rect x="167.5" y="119.5" width="393.2" height="55.4" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="364.1" y="143.4" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">Data Splitting</text>
+<text x="364.1" y="159.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">80% Training Set / 20% Independent Test Set</text>
+<line x1="363.2" y1="174.9" x2="363.2" y2="198.7" stroke="#171717" stroke-width="0.9" />
+<path d="M 359.8 197.7 L 363.2 204.7 L 366.59999999999997 197.7 Z" fill="#080808"/>
+<rect x="167.5" y="205.5" width="393.2" height="50.6" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="364.1" y="227.6" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">Model Training and Internal Validation</text>
+<text x="364.1" y="244.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">Training on the training set with cross-validation and model selection</text>
+<line x1="363.2" y1="256.1" x2="363.2" y2="273" stroke="#171717" stroke-width="0.9" />
+<line x1="223.7" y1="273" x2="465.5" y2="273" stroke="#171717" stroke-width="0.9" />
+<line x1="223.7" y1="273" x2="223.7" y2="285.8" stroke="#171717" stroke-width="0.9" />
+<path d="M 220.29999999999998 284.8 L 223.7 291.8 L 227.1 284.8 Z" fill="#080808"/>
+<line x1="465.5" y1="273" x2="465.5" y2="285.8" stroke="#171717" stroke-width="0.9" />
+<path d="M 462.1 284.8 L 465.5 291.8 L 468.9 284.8 Z" fill="#080808"/>
+<rect x="109.5" y="292.5" width="227.5" height="236.7" rx="4.8" fill="url(#blueArea)" stroke="#3779ff" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="223.25" y="314" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#00248b">Traditional Machine Learning</text>
+<text x="223.25" y="331.4" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#00248b">(Baseline Models)</text>
+<rect x="120.5" y="346.3" width="44.7" height="91.3" rx="6.2" fill="url(#blueCard)" stroke="#4479ff" stroke-width="0.85" />
+<text x="142.85" y="396.1" text-anchor="middle" font-size="10.7" font-weight="normal" fill="#080808" transform="matrix(0.9814585908529049 0 0 1 2.648640296662538 0)">XGBoost</text>
+<rect x="171.5" y="346.3" width="45" height="91.3" rx="6.2" fill="url(#blueCard)" stroke="#4479ff" stroke-width="0.85" />
+<text x="194" y="396.1" text-anchor="middle" font-size="10.7" font-weight="normal" fill="#080808" transform="matrix(0.8412197686645637 0 0 1 30.80336487907464 0)">LightGBM</text>
+<rect x="223.1" y="346.3" width="52.5" height="91.3" rx="6.2" fill="url(#blueCard)" stroke="#4479ff" stroke-width="0.85" />
+<text x="249.35" y="389.4" text-anchor="middle" font-size="10.7" font-weight="normal" fill="#080808">Random</text>
+<text x="249.35" y="402.9" text-anchor="middle" font-size="10.7" font-weight="normal" fill="#080808">Forest</text>
+<rect x="283.1" y="346.3" width="44.9" height="91.3" rx="6.2" fill="url(#blueCard)" stroke="#4479ff" stroke-width="0.85" />
+<text x="305.55" y="396.1" text-anchor="middle" font-size="10.7" font-weight="normal" fill="#080808">GBDT</text>
+<rect x="119.5" y="447.2" width="210.4" height="75.2" rx="4.3" fill="url(#blueSearch)" stroke="#4479ff" stroke-width="0.85" />
+<text x="224.7" y="467" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#00248b">10-fold Cross-Validation +</text>
+<text x="224.7" y="481.8" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#00248b">Bayesian Optimization</text>
+<text x="224.7" y="498.2" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#080808">Hyperparameter tuning and</text>
+<text x="224.7" y="512.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#080808">model training</text>
+<rect x="353.5" y="292.5" width="212.5" height="236.7" rx="4.8" fill="url(#redArea)" stroke="#ff5454" stroke-width="0.9" stroke-dasharray="6 4"/>
+<text x="459.75" y="314" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#f00000">Automated Machine Learning</text>
+<text x="459.75" y="331.4" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#f00000">(AutoGluon)</text>
+<line x1="463.8" y1="342.2" x2="463.8" y2="358.2" stroke="#2c2c2c" stroke-width="0.8" />
+<rect x="398.5" y="358.6" width="126.3" height="66.1" rx="6.8" fill="url(#redCard)" stroke="#ff4242" stroke-width="0.9" />
+<text x="461.65" y="388.7" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#080808">AutoGluon</text>
+<text x="461.65" y="405.1" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#080808">TabularPredictor</text>
+<line x1="463.8" y1="424.7" x2="463.8" y2="447.2" stroke="#2c2c2c" stroke-width="0.8" />
+<rect x="360.8" y="447.2" width="198.5" height="74.3" rx="4.5" fill="url(#redSearch)" stroke="#ff7373" stroke-width="0.8" />
+<text x="460.05" y="471.1" text-anchor="middle" font-size="12" font-weight="bold" fill="#f00000" transform="matrix(0.9057706355003653 0 0 1 43.35021913805695 0)">Automatic model training and ensemble</text>
+<text x="460.05" y="491.1" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#080808">Model selection, multi-layer stacking,</text>
+<text x="460.05" y="505.4" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#080808">weighted ensemble</text>
+<line x1="223.7" y1="529.2" x2="223.7" y2="545.1" stroke="#171717" stroke-width="0.9" />
+<line x1="465.5" y1="529.2" x2="465.5" y2="545.1" stroke="#171717" stroke-width="0.9" />
+<line x1="223.7" y1="545.1" x2="465.5" y2="545.1" stroke="#171717" stroke-width="0.9" />
+<line x1="361.7" y1="545.1" x2="361.7" y2="555.5" stroke="#171717" stroke-width="0.9" />
+<path d="M 358.3 554.5 L 361.7 561.5 L 365.09999999999997 554.5 Z" fill="#080808"/>
+<rect x="167.8" y="562.2" width="391.3" height="65.4" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="363.45" y="582.8" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">Final Model Determination</text>
+<text x="363.45" y="600.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">Select the optimal model for each method</text>
+<text x="363.45" y="614.8" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">based on internal validation results</text>
+<line x1="363.3" y1="627.6" x2="363.3" y2="646.6" stroke="#171717" stroke-width="0.9" />
+<path d="M 359.90000000000003 645.6 L 363.3 652.6 L 366.7 645.6 Z" fill="#080808"/>
+<rect x="167.5" y="653.3" width="393.2" height="80.5" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="364.1" y="674" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">Model Evaluation on Independent Test Set</text>
+<text x="364.1" y="691.2" text-anchor="middle" font-size="11.7" fill="#080808" xml:space="preserve">R<tspan baseline-shift="super" font-size="8.2">2</tspan>, MAE, RMSE, MAPE</text>
+<text x="364.1" y="708.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">Evaluate the predictive performance of different models</text>
+<text x="364.1" y="722.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">using the same independent test set</text>
+<line x1="363.3" y1="733.8" x2="363.3" y2="753.6" stroke="#171717" stroke-width="0.9" />
+<path d="M 359.90000000000003 752.6 L 363.3 759.6 L 366.7 752.6 Z" fill="#080808"/>
+<rect x="167.7" y="760.4" width="393" height="70" rx="3.1" fill="url(#grey)" stroke="#222222" stroke-width="1" />
+<text x="364.2" y="782.9" text-anchor="middle" font-size="14.2" font-weight="bold" fill="#080808">SHAP Interpretability Analysis</text>
+<text x="364.2" y="801.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">Feature importance, dependence analysis,</text>
+<text x="364.2" y="816.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#080808">engineering interpretation</text>
+</g></svg>

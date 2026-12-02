@@ -1,0 +1,24 @@
+{
+  "model": "WeightedEnsemble_L2",
+  "train": {
+    "R2": 0.9950121605875174,
+    "MAE": 4.69535768902491,
+    "RMSE": 6.925449760178325,
+    "MAPE_percent": 4.480974887770002
+  },
+  "test": {
+    "R2": 0.969225964391389,
+    "MAE": 9.452327108383178,
+    "RMSE": 13.148101662771069,
+    "MAPE_percent": 9.510993066657807
+  },
+  "old_cached_test": {
+    "R2": 0.969225966179665,
+    "MAE": 9.4523269375,
+    "RMSE": 13.148101280753641,
+    "MAPE_percent": 9.5109928878928
+  },
+  "test_prediction_max_abs_difference_vs_old_cache": 7.055664070776402e-06,
+  "test_prediction_mean_abs_difference_vs_old_cache": 1.410690306125062e-06,
+  "all_test_predictions_match_old_cache_at_1e-4": true
+}

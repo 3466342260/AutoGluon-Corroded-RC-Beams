@@ -1,0 +1,20 @@
+{
+  "mode": "cache_only_no_model_execution",
+  "test": {
+    "R2": 0.969225966179665,
+    "MAE_kN": 9.4523269375,
+    "MSE_kN2": 172.87256728895554,
+    "RMSE_kN": 13.148101280753641,
+    "MAPE_percent": 9.5109928878928
+  },
+  "train_n": 126,
+  "test_n": 32,
+  "feature_count": 12,
+  "SHAP_shape": [
+    158,
+    12
+  ],
+  "SHAP_additivity_max_abs_error": 1.1368683772161603e-13,
+  "source_scope": "Original manuscript prediction CSV plus verified 26-Nov-2026 SHAP reproduction",
+  "historical_model_snapshot_recovered": false
+}

@@ -1,0 +1,58 @@
+{
+  "raster_files": [
+    {
+      "file": "Figure1_Histograms_Origin_16cm_600dpi_review.png",
+      "pixels": [
+        3780,
+        3300
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "width_cm": 16.002,
+      "height_cm": 13.97,
+      "sha256": "7bb70bbf8f0f058a48a90441d81740ae7c95f56af19ee3872f7c60be130e6381"
+    },
+    {
+      "file": "Figure1_Histograms_Origin_16cm_600dpi_review.tif",
+      "pixels": [
+        3780,
+        3300
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_cm": 16.002,
+      "height_cm": 13.97,
+      "sha256": "9557d0ca090812f42646598b42532614d1379f46d9c2ff45cd9d7f55681d9067"
+    }
+  ],
+  "pdf_page_points": [
+    0.0,
+    0.0,
+    454.0,
+    396.0
+  ],
+  "pdf_fonts": [
+    "/TimesNewRomanPSMT",
+    "None",
+    "None",
+    "/TimesNewRomanPSMT",
+    "/TimesNewRomanPS-ItalicMT",
+    "None",
+    "/TimesNewRomanPSMT",
+    "/TimesNewRomanPSMT",
+    "/TimesNewRomanPS-ItalicMT",
+    "None",
+    "/TimesNewRomanPSMT",
+    "None",
+    "None"
+  ],
+  "native_project_reopen_passed": true,
+  "all_panel_totals": 158,
+  "source_file_untouched": true,
+  "review_status": "Saved to the submission folder at the user's explicit request.",
+  "saved_destination": "E:\\科研1\\computation 期刊投稿版\\图1_Origin直方图_600dpi_2026-11-27_220016"
+}

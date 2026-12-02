@@ -1,0 +1,54 @@
+{
+  "recorded_at": "2026-12-01T18:48:25.939580+08:00",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "E:\\anaconda\\python.exe",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "modules": {
+    "numpy": {
+      "version": "2.1.3",
+      "file": "E:\\anaconda\\Lib\\site-packages\\numpy\\__init__.py"
+    },
+    "pandas": {
+      "version": "3.0.2",
+      "file": "E:\\anaconda\\Lib\\site-packages\\pandas\\__init__.py"
+    },
+    "sklearn": {
+      "version": "1.8.0",
+      "file": "E:\\anaconda\\Lib\\site-packages\\sklearn\\__init__.py"
+    },
+    "xgboost": {
+      "version": "3.2.0",
+      "file": "E:\\anaconda\\Lib\\site-packages\\xgboost\\__init__.py"
+    },
+    "lightgbm": {
+      "version": "4.6.0",
+      "file": "E:\\anaconda\\Lib\\site-packages\\lightgbm\\__init__.py"
+    },
+    "bayes_opt": {
+      "version": "3.2.1",
+      "file": "E:\\anaconda\\Lib\\site-packages\\bayes_opt\\__init__.py"
+    },
+    "joblib": {
+      "version": "1.4.2",
+      "file": "E:\\anaconda\\Lib\\site-packages\\joblib\\__init__.py"
+    },
+    "openpyxl": {
+      "version": "3.1.5",
+      "file": "E:\\anaconda\\Lib\\site-packages\\openpyxl\\__init__.py"
+    },
+    "scipy": {
+      "version": "1.15.3",
+      "file": "E:\\anaconda\\Lib\\site-packages\\scipy\\__init__.py"
+    },
+    "matplotlib": {
+      "version": "3.10.8",
+      "file": "E:\\anaconda\\Lib\\site-packages\\matplotlib\\__init__.py"
+    },
+    "threadpoolctl": {
+      "version": "3.5.0",
+      "file": "E:\\anaconda\\Lib\\site-packages\\threadpoolctl.py"
+    }
+  },
+  "bayesian_optimization": "3.2.1",
+  "scope": "New independent-baseline experiment; not historical baseline versions."
+}
