@@ -1,91 +1,72 @@
-# Reproducibility materials — version 1.0.0
+# Reproducibility materials
 
-This local submission package was assembled on 2 December 2026. It contains the
-accepted MAE-selected independent-baseline experiments and the verified 26-November
-AutoGluon reproduction with cached predictions and SHAP values. The later R2-selected
-baseline trial was not adopted and is not included. No training, tuning, model loading
-or SHAP calculation was performed while preparing these archives.
+## Files
 
-## Start here
+- `inputs/`: raw workbook, common 126/32 partition, 12-feature order and ten CV folds.
+- `code/`: AutoGluon, four baseline, cached metric and SHAP plotting entry points.
+- `results/<model>/`: saved baseline pipeline, final parameters, 200 CV trials and predictions.
+- `autogluon_reference/`: executed AutoGluon source, log, environment and SHAP/prediction caches.
+- `reports/`: final test/train/OOF metrics, parameters and recorded environment.
+- `publication_figures/sources/`: Origin project and Python/JavaScript/SVG figure sources.
+- `../image/`: all ten final manuscript figures.
 
-- `reports/Test_metrics_all_five_models.csv`: final five-model test metrics.
-- `inputs/split_indices.json`: original saved 126/32 partition and 12-feature order.
-- `code/autogluon_verified_workflow.py`: portable AutoGluon entry point.
-- `code/baseline_common.py` and four `run_*.py` scripts: accepted baseline training implementation.
-- `autogluon_reference/`: preserved original execution source, logs, metadata and caches.
-- `results/`: four saved baseline pipelines, parameters, 200 CV candidate evaluations per model,
-  train/test/OOF predictions and actual environment records.
-- `publication_figures/`: latest ten images and the available Origin, Python and SVG/JavaScript sources.
-- `PACKAGING_CHANGES.md`: exact packaging-only adaptations and remaining limitations.
-- `provenance/`: historical comparison data and preserved original source readmes/plotting entries.
+## Environments
 
-## Separate environments
+AutoGluon: Python 3.9.25; use `requirements_AutoGluon_reference.txt`.
+Baselines: Python 3.13.5; use `requirements_baselines.txt`.
+These are separate recorded environments. AutoGluon pandas import was 2.3.1;
+its distribution metadata recorded 2.3.3. Both original records are retained.
+Numerical plotting versions are in
+`publication_figures/sources/Figures4_6/reference_reports/plotting_environment.json`.
+Figure 1 requires Origin 2026. SVG rendering requires Node.js, sharp 0.35.5,
+and the Times New Roman and Arial fonts. Rebuilding Figures 2/3 from JavaScript
+also needs Python with Pillow; set `PYTHON` to the intended Python executable.
 
-AutoGluon: Python 3.9.25 and `requirements_AutoGluon_reference.txt`.
-Independent baselines: Python 3.13.5 and `requirements_baselines.txt`.
-These are recorded experiment environments, not versions inferred from the packaging runtime.
-Retain the documented pandas import/distribution-metadata discrepancy (actual import 2.3.1,
-model distribution metadata 2.3.3); see the original records. No dependencies were installed here.
+## Read saved results
 
-## First verify preserved numbers (no training)
+Run from this directory:
 
-From this extracted folder, in the documented compatible environment:
+```sh
+python code/autogluon_verified_workflow.py verify-cache
+python code/export_metrics.py --output-dir ../metrics_check
+```
 
-    python code/autogluon_verified_workflow.py verify-cache
+To predict with the paired complete AutoGluon model, in its recorded environment:
 
-This reads cached predictions/SHAP and writes a verification report under `reports/`.
-The package preparation also independently checked all five test metrics, saved split,
-SHAP dimensions/additivity, all four trial counts, and saved-file checksums.
+```sh
+python code/autogluon_verified_workflow.py predict-saved-model --model-path ../AutoGluon_model_v1.0.0/model_seed20 --output-dir ../prediction_check
+```
 
-## Use the saved AutoGluon predictor
+To render figures from saved numbers or SVGs:
 
-Extract the paired `AutoGluon_model_v1.0.0.zip` next to this extracted package.
-Its predictor path is `../AutoGluon_model_v1.0.0/model_seed20`.
-In the AutoGluon environment, using a new empty output directory:
+```sh
+python publication_figures/sources/Figures4_6/code/export_scientific_figures.py --output-dir ../figures4_6
+python code/SHAP_cached_export_16cm_600dpi.py --output-dir ../figures7_9
+node publication_figures/sources/render_svg.cjs ../figures2_3_10
+```
 
-    python code/autogluon_verified_workflow.py predict-saved-model --model-path ../AutoGluon_model_v1.0.0/model_seed20 --output-dir ../saved_model_prediction_check
+Output directories for prediction/plotting must be new or empty.
 
-The complete AutoGluon model is in that second archive; the four baseline model files
-are already in this archive under `results/<model>/model_pipeline.joblib`.
-Normal AutoGluon version checks remain enabled.
+## Optional fresh training
 
-## Optional independent fresh experiments
+```sh
+python code/create_fresh_run.py --dest ../baseline_fresh_run
+python ../baseline_fresh_run/code/launch_all.py --init-points 20 --n-iter 180
+python code/autogluon_verified_workflow.py train --output-dir ../autogluon_fresh_run
+```
 
-Only use these commands if deliberately starting a new training run:
+Saved baselines: split/CV/optimizer seeds 20, estimator seed 0, NumPy seed 42;
+ten shuffled training folds, 20 initialization points + 180 Bayesian iterations,
+minimum unweighted mean fold MAE. StandardScaler is fitted within each fold.
+AutoGluon used R² selection, best_quality, ten bagging folds, one bagging set,
+and zero additional main-fit stacking levels after dynamic stacking assessment.
+Its final weights are LightGBM_r188_BAG_L1=0.625 and XGBoost_BAG_L1=0.375.
+Kernel SHAP explains all 158 specimens, with 20 weighted training-set k-means
+centres and nsamples=500. Additional fresh fits need not be numerically identical.
 
-    python code/create_fresh_run.py --dest ../baseline_fresh_reproduction
-    python ../baseline_fresh_reproduction/code/launch_all.py --init-points 20 --n-iter 180
-
-The saved accepted baseline runs used the original saved split (seed 20), ten shuffled
-training CV folds (seed 20), estimator seed 0, optimizer seed 20 and NumPy seed 42.
-The objective was negative mean fold MAE: 20 initial points + 180 Bayesian iterations.
-No specimen identifier is an input feature; source-row indices are retained for alignment.
-Do not describe every random state as 20. Fresh fits need not be numerically identical
-under different hardware, dependencies or time-budget completion of AutoGluon candidates.
-
-## Figures and result tables
-
-See `publication_figures/README.md`. Numerical figures reuse accepted cached data.
-Table 4 improvements use full precision and are formatted to two decimals only for display.
-Figures 2/3/10 are faithful diagram/interface reconstructions. Their illustrative text is
-not additional evidence of fitted stacking layers, SHAP ranks or a working GUI.
-
-## Provenance and limits
-
-The original independent historical AutoGluon model snapshot was not recovered. The
-included verified 26-Nov reproduction matches manuscript metric precision; saved test
-predictions differ from the original cached manuscript CSV by less than 0.00001 kN.
-The actual main fit had zero additional stacking levels after DyStack. The final weighted
-ensemble combines LightGBM_r188_BAG_L1 (0.625) and XGBoost_BAG_L1 (0.375).
-Old baseline predictions in `provenance/` are historical comparison inputs only and remain
-because the revision-summary code reads them. They are not the accepted final test outputs.
-New-vs-old baseline changes include multiple recorded corrections, not only identifier removal.
-The executable application behind the original Figure 10 screenshot was not found; this
-package contains the reconstructed visual, not a runnable prediction GUI implementation.
-
-## Release metadata
-
-This is a local prepared archive, not an online publication. No DOI or public URL has
-been assigned. Authors/affiliations, reuse licenses and dataset-source attribution should
-be finalized for the repository record before public release. No license grant is invented
-by this packaging step. SHA256_manifest.json covers the included files except itself.
+The scripts in `autogluon_reference/` are preserved execution evidence and retain
+original machine paths; the portable entry point is `code/autogluon_verified_workflow.py`.
+The model is a verified reproduction, as described in the repository README.
+Figures 2/3 contain conceptual stacking text and illustrative graphics; actual fit
+settings and SHAP ranks are recorded in the logs and Tables 5/Figures 8–9.
+Figure 10 is a visual reconstruction; runnable GUI source was not recovered.

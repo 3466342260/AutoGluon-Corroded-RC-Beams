@@ -7,8 +7,10 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const sharp = require('C:/Users/Wzq/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
-const ROOT = __dirname;
+const sharp = require('sharp');
+const ROOT=path.resolve(process.argv[2] || '');
+if(!process.argv[2] || (fs.existsSync(ROOT) && fs.readdirSync(ROOT).length)) throw Error('Provide a new empty output directory');
+fs.mkdirSync(ROOT,{recursive:true});
 const W=1448,H=1086;
 const S=[];
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -184,7 +186,7 @@ fs.writeFileSync(svgFile,svg);
  if(m.width!==4800||m.height!==3600||m.density!==600)throw new Error('Unexpected output dimensions');
  const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
  fs.writeFileSync(path.join(ROOT,'reconstruction_manifest.json'),JSON.stringify({
-  created_local_date:'2026-12-02',source_reference:'E:/科研1/computation 期刊投稿版/投稿第二版_全部图片_2026-12-01/Figure10_Interface_original_resolution.png',
+  created_local_date:'2026-12-02',source_reference:'Manuscript reference illustration',
   method:'New deterministic vector reconstruction of the supplied interface illustration; source raster not embedded',renderer_versions:sharp.versions,
   scope:'Visual illustration with unchanged example values; not an executed application screenshot, model prediction or SHAP computation',
   output_pixels:[4800,3600],density_dpi:600,effective_dpi_at_16cm:4800/(16/2.54),

@@ -41,25 +41,41 @@ def save(fig,path):
     fig.savefig(Path(path).with_suffix('.tif'),dpi=600,facecolor='white',pil_kwargs={'compression':'tiff_lzw'})
     plt.close(fig)
 
+def configure_plot():
+    plt.rcParams.update({'font.family': 'Times New Roman', 'font.size': 8,
+                         'axes.labelsize': 9, 'axes.titlesize': 9,
+                         'xtick.labelsize': 8, 'ytick.labelsize': 8,
+                         'pdf.fonttype': 42, 'ps.fonttype': 42})
+
+
 def boxplot(frames,outpath):
-    settings()
-    names=list(frames)
-    vals=[np.abs(frames[n]['True'].to_numpy()-frames[n]['Predicted'].to_numpy()) for n in names]
-    fig,ax=plt.subplots(figsize=(6.3,6.3*90/170))
-    box=ax.boxplot(vals,tick_labels=names,patch_artist=True,showfliers=False,widths=.55)
-    for patch,color in zip(box['boxes'],COLORS):
-        patch.set(facecolor=color,alpha=.65,edgecolor='black',linewidth=.7)
-    for med in box['medians']:med.set(color='black',linewidth=1.1)
-    for line in box['whiskers']+box['caps']:line.set(color='black',linewidth=.7)
-    rng=np.random.RandomState(42)
-    for i,y in enumerate(vals):
-        ax.scatter(rng.normal(i+1,.06,size=len(y)),y,alpha=.45,s=12,color=COLORS[i],edgecolor='black',linewidth=.2)
-    ax.set_ylabel('Absolute residual (kN)');ax.set_xlabel('Model')
-    ax.set_title('Comparison of Absolute Residuals on the Testing Set',pad=7)
-    ax.tick_params(axis='x',labelrotation=20)
-    ax.grid(axis='y',linestyle='--',alpha=.4,linewidth=.6)
+    configure_plot()
+    names = ['XGBoost', 'LightGBM', 'GBDT', 'Random Forest', 'AutoGluon-WE']
+    values = [np.abs(frames[n]['True'].to_numpy() - frames[n]['Predicted'].to_numpy()) for n in names]
+    # 3780 pixels at 600 dpi gives 160.02 mm; do not crop with bbox_inches='tight'.
+    fig, ax = plt.subplots(figsize=(3780 / 600, 2126 / 600))
+    box = ax.boxplot(values, tick_labels=names, patch_artist=True, showfliers=False, widths=.55)
+    for patch, color in zip(box['boxes'], COLORS):
+        patch.set(facecolor=color, alpha=.65, edgecolor='black', linewidth=.7)
+    for median in box['medians']:
+        median.set(color='black', linewidth=1.1)
+    for line in box['whiskers'] + box['caps']:
+        line.set(color='black', linewidth=.7)
+    rng = np.random.RandomState(42)
+    for i, values_i in enumerate(values):
+        ax.scatter(rng.normal(i + 1, .06, size=len(values_i)), values_i,
+                   alpha=.45, s=12, color=COLORS[i], edgecolor='black', linewidth=.2)
+    ax.set_ylabel('Absolute residual (kN)')
+    ax.set_xlabel('Model')
+    ax.set_title('Comparison of Absolute Residuals on the Testing Set', pad=7)
+    ax.tick_params(axis='x', labelrotation=20)
+    ax.grid(axis='y', linestyle='--', alpha=.4, linewidth=.6)
     fig.tight_layout(pad=.8)
-    save(fig,outpath)
+    path = Path(outpath)
+    fig.savefig(path, dpi=600, facecolor='white')
+    fig.savefig(path.with_suffix('.pdf'), facecolor='white')
+    plt.close(fig)
+
 
 def shap_plots(values,X,outdir):
     import shap

@@ -2890,23 +2890,13 @@
     "sha256": "74b860b3270666137a4d543c3e3d1e4e473d54636f7593d1c17bf693e6540bbe"
   },
   {
-    "file": "PACKAGE_CONTENTS.csv",
-    "bytes": 36669,
-    "sha256": "bc7a2085187c20e8179c8b5e1f3b1ea8aed6ae4abd94afe7d82b4559b1a68d1f"
-  },
-  {
     "file": "README.md",
-    "bytes": 1658,
-    "sha256": "43a2f682dad6ea678211c05a84ad3d56413034f1c28475fcc204496b25674e44"
+    "bytes": 809,
+    "sha256": "0bf5509640c4f6aef66abc9aec98a7d714b63287b5767001203ffd9095f56e88"
   },
   {
     "file": "requirements_AutoGluon_reference.txt",
     "bytes": 397,
     "sha256": "6d50ce5993076062a66fe652fb8c81f3d4950e112c8b2f57f8ce9a580e2e09a4"
-  },
-  {
-    "file": "使用说明_中文.txt",
-    "bytes": 730,
-    "sha256": "9eb60ab034ef1f8d04d6bb1a9461eeb99448c477cb34fbedc4a2028d239021cc"
   }
 ]

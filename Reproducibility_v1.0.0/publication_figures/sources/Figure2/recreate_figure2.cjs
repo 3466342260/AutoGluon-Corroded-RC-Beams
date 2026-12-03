@@ -6,9 +6,11 @@
  */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
-const sharp=require('C:/Users/Wzq/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
-const ROOT=__dirname;
-const PY='C:/Users/Wzq/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe';
+const sharp=require('sharp');
+const ROOT=path.resolve(process.argv[2] || '');
+if(!process.argv[2] || (fs.existsSync(ROOT) && fs.readdirSync(ROOT).length)) throw Error('Provide a new empty output directory');
+fs.mkdirSync(ROOT,{recursive:true});
+const PY=process.env.PYTHON || 'python';
 const S=[],fits=[];
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function add(s){S.push(s);}
@@ -198,7 +200,7 @@ const metricCode=[
  'for q in a:',
  ' f=(\"arialbd.ttf\" if q[\"weight\"]==\"bold\" else \"arial.ttf\") if q[\"family\"]==\"Arial\" else (\"timesbi.ttf\" if q[\"weight\"]==\"bold\" and q[\"style\"]==\"italic\" else \"timesbd.ttf\" if q[\"weight\"]==\"bold\" else \"timesi.ttf\" if q[\"style\"]==\"italic\" else \"times.ttf\")',
  ' k=(f,round(q[\"size\"]*20))',
- ' if k not in cache: cache[k]=ImageFont.truetype(\"C:/Windows/Fonts/\"+f,k[1])',
+ ' if k not in cache: cache[k]=ImageFont.truetype(f,k[1])',
  ' out.append(cache[k].getlength(q[\"text\"])/20)',
  'json.dump(out,sys.stdout)'
 ].join('\n');
@@ -215,8 +217,7 @@ fs.writeFileSync(path.join(ROOT,svgName),svg);
  if(m.width!==5490||m.height!==2814||m.density!==600)throw Error('Invalid dimensions');
  const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
  fs.writeFileSync(path.join(ROOT,'reconstruction_manifest.json'),JSON.stringify({
-  created_local_date:'2026-12-02',source_reference:'C:/Users/Wzq/AppData/Local/Temp/codex-clipboard-db436e3d-de91-4e80-87b2-466bb82836f7.png',
-  larger_same_version_reference:'C:/Users/Wzq/Documents/ChatGPT/w/submission_second_20261201/provenance/original_figure_2.png',
+  created_local_date:'2026-12-02',source_reference:'Manuscript reference illustration',
   method:'New vector reconstruction; no original raster embedded and no raster upscaling',
   scope:'User-requested faithful copy of the reference conceptual diagram; multilayer stacking and SHAP illustrative bars retained from reference, not claims about verified final training',
   scientific_caveat:'Verified main AutoGluon fit used zero additional stacking levels; reference illustrative SHAP labels/order differ from actual Table 5 and Figures 8/9.',

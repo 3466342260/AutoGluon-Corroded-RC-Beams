@@ -4,9 +4,12 @@
  */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
-const sharp=require('C:/Users/Wzq/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
-const PY='C:/Users/Wzq/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe';
-const ROOT=__dirname,S=[],fits=[];
+const sharp=require('sharp');
+const PY=process.env.PYTHON || 'python';
+const ROOT=path.resolve(process.argv[2] || '');
+if(!process.argv[2] || (fs.existsSync(ROOT) && fs.readdirSync(ROOT).length)) throw Error('Provide a new empty output directory');
+fs.mkdirSync(ROOT,{recursive:true});
+const S=[],fits=[];
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const add=s=>S.push(s);
 function rect(x,y,w,h,fill,stroke,r=0,sw=.8,more=''){
@@ -144,7 +147,7 @@ const metricCode=[
  'for q in a:',
  ' f=\"timesbd.ttf\" if q[\"weight\"]==\"bold\" else \"times.ttf\"',
  ' k=(f,round(q[\"size\"]*20))',
- ' if k not in cache: cache[k]=ImageFont.truetype(\"C:/Windows/Fonts/\"+f,k[1])',
+ ' if k not in cache: cache[k]=ImageFont.truetype(f,k[1])',
  ' out.append(cache[k].getlength(q[\"text\"])/20)',
  'json.dump(out,sys.stdout)'
 ].join('\n');
@@ -162,7 +165,7 @@ fs.writeFileSync(path.join(ROOT,SVG),svg);
  const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
  fs.writeFileSync(path.join(ROOT,'reconstruction_manifest.json'),JSON.stringify({
   created_local_date:'2026-12-02',
-  source_reference:'C:/Users/Wzq/AppData/Local/Temp/codex-clipboard-bc7dc457-e32d-442c-8e31-1bc9e1231854.png',
+  source_reference:'Manuscript reference illustration',
   source_pixels:[582,873],output_pixels:[3780,5670],dpi:600,
   method:'New SVG vector reconstruction of supplied workflow, no raster embedding or raster upscaling',
   scope:'Reference-faithful diagram; reference wording retained, not new training evidence',
