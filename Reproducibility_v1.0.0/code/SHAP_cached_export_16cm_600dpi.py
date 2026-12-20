@@ -22,7 +22,7 @@ LABELS={
     'b (mm)':r'$b$ (mm)', 'a / d':r'$a/d$', 'h (mm)':r'$h$ (mm)',
     's (mm)':r'$s$ (mm)', 'eta_w (%)':r'$\eta_{\mathrm{w}}$ (%)',
     'fyv (MPa)':r'$f_{\mathrm{yv}}$ (MPa)', 'd (mm)':r'$d$ (mm)',
-    'rho_v':r'$\rho_{\mathrm{v}}$', 'fy (MPa)':r'$f_{\mathrm{y}}$ (MPa)',
+    'rho_v':r'$\rho_{\mathrm{v}}$ (%)', 'fy (MPa)':r'$f_{\mathrm{y}}$ (MPa)',
     'f′c(MPa)':r"$f'_{\mathrm{c}}$ (MPa)", 'rho_l (%)':r'$\rho_{\mathrm{l}}$ (%)',
     'eta_l (%)':r'$\eta_{\mathrm{l}}$ (%)'
 }

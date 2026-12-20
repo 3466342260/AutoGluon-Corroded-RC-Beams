@@ -98,7 +98,7 @@ panel(18,389,566,128,'Material Properties');text(568,416,'Unit: MPa',15,'#5866bf
 math(35,454,'f′','c','(MPa)');math(229,454,'f','y','(MPa)');math(409,454,'f','yv','(MPa)');
 input(35,467,172,'32.5');input(229,467,157,'400');input(410,467,160,'300');
 panel(18,530,566,128,'Reinforcement Parameters');
-math(35,594,'ρ','l','(%)');math(229,594,'ρ','v');math(409,594,'s','','(mm)');
+math(35,594,'ρ','l','(%)');math(229,594,'ρ','v','(%)');math(409,594,'s','','(mm)');
 input(35,606,172,'1.20');input(229,606,157,'0.25');input(410,606,160,'150');
 panel(18,672,566,128,'Corrosion Parameters',{orange:true});text(567,699,'Unit: %',15,'#5866bf','normal','end');
 math(35,738,'η','l','(%)');math(322,738,'η','w','(%)');

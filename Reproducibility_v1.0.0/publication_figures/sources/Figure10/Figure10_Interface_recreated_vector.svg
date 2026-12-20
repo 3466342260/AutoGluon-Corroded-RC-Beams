@@ -80,7 +80,7 @@
 <line x1="18" y1="567" x2="584" y2="567" stroke="#d4eaff" stroke-width="1" />
 <text x="45" y="556" font-size="20" fill="#0000e8" font-weight="bold" text-anchor="start" >Reinforcement Parameters</text>
 <text x="35" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">l</tspan> <tspan font-family="Arial" font-style="normal">(%)</tspan></text>
-<text x="229" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">v</tspan></text>
+<text x="229" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">ρ</tspan><tspan font-family="Times New Roman" font-style="italic" baseline-shift="sub" font-size="12.959999999999999">v</tspan> <tspan font-family="Arial" font-style="normal">(%)</tspan></text>
 <text x="409" y="594" font-size="18" fill="#0202b9" text-anchor="start"><tspan font-family="Times New Roman" font-style="italic">s</tspan> <tspan font-family="Arial" font-style="normal">(mm)</tspan></text>
 <rect x="35" y="606" width="172" height="36" rx="3" fill="url(#field)" stroke="#bdd6ff" stroke-width="1"/>
 <text x="48" y="631" font-size="18" fill="#0000c8" font-weight="normal" text-anchor="start" >1.20</text>

@@ -156,8 +156,8 @@
   },
   {
     "file": "code/SHAP_cached_export_16cm_600dpi.py",
-    "bytes": 7110,
-    "sha256": "30f88dc11d96900c1ad41cc2717c5b6e4787cb7d0beb9592f0a4a9adecb43c16"
+    "bytes": 6976,
+    "sha256": "76dd936f5362bccb6a3886bee494930feb3d997a2fa269ac11a52bd8b12ea645"
   },
   {
     "file": "experiment_plan_before_new_test_evaluation.json",
@@ -216,13 +216,13 @@
   },
   {
     "file": "publication_figures/sources/Figure10/Figure10_Interface_recreated_vector.svg",
-    "bytes": 41271,
-    "sha256": "897849199bd80870d81288c4c776c48b749c101710cf70208e730269baf24d83"
+    "bytes": 41330,
+    "sha256": "ae9cb10300c188ac99f033a16c5d54c01c4df036f5bbe310615196526b5bcb5a"
   },
   {
     "file": "publication_figures/sources/Figure10/recreate_figure10.cjs",
-    "bytes": 17918,
-    "sha256": "418f2890e0070f1fef406cde1025caf28f1bf9516e8f6e4e5eedec2f3f4a4ed9"
+    "bytes": 17727,
+    "sha256": "b6c4138bf7300e60e6da48b971c0bb51d875c9d60af42142d18db5ab903e05ea"
   },
   {
     "file": "publication_figures/sources/Figure1_Origin/data_audit.json",
