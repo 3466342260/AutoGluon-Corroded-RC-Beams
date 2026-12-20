@@ -231,13 +231,13 @@
   },
   {
     "file": "publication_figures/sources/Figure1_Origin/draw_histograms_in_origin.py",
-    "bytes": 8136,
-    "sha256": "ad4a4fbae2520b084b76ad7365573d1edee7ddd198a59c865e768c7e6475e4ba"
+    "bytes": 8137,
+    "sha256": "ee9b7efe6033b16d10a1d3035d2e64e0fcc2a5effbe752094cc846630f34e8ef"
   },
   {
     "file": "publication_figures/sources/Figure1_Origin/Figure1_Histograms_Origin.opju",
-    "bytes": 418379,
-    "sha256": "c72b9a12dff0da0ba6517fc0cdad72ca6a9da941e65399645e9f9e419343394e"
+    "bytes": 418345,
+    "sha256": "a3e761ee555eb24cfc76f7276a399a9a8b8e80ed7f99082401b478126db5cf9a"
   },
   {
     "file": "publication_figures/sources/Figure1_Origin/inputs/111.xlsx",
@@ -246,8 +246,8 @@
   },
   {
     "file": "publication_figures/sources/Figure1_Origin/review_files/Origin_histogram_counts_and_settings.json",
-    "bytes": 14439,
-    "sha256": "d1ab836a7ecbe93d55d01337d0a19238f0bda71ef82677edb6a5bff8b5d5ea18"
+    "bytes": 14440,
+    "sha256": "1fd0f54ae2b1e3fb08e13532080e8470baefd9f0a2abe08a5953aedb506b133a"
   },
   {
     "file": "publication_figures/sources/Figure2/Figure2_Framework_recreated_reference_vector.svg",
